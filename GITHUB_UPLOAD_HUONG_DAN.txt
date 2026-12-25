@@ -1,18 +1,11 @@
-HUONG DAN CAP NHAT GITHUB PAGES – VONG CHUNG KET 1.0.2
+HUONG DAN CAP NHAT GITHUB PAGES – VONG CHUNG KET V1.0.4
 
-1. Giai nen goi KMM_Vong_Chung_Ket_GitHub_Frontend_v1.0.2.zip.
-2. Mo repository khong-mot-minh-chung-ket.
-3. Chon Add file → Upload files.
-4. Mo thu muc giai nen; chon toan bo noi dung ben trong (khong tai file ZIP va khong tai thu muc cha len).
-5. Keo tha vao GitHub de ghi de cac file trung ten va bo sung cac tep moi neu co.
-6. Commit changes vao nhanh main.
-7. Cho GitHub Pages hoan tat deploy; mo lai trang va nhan Ctrl+F5.
+1. Giai nen ZIP.
+2. Mo repository khong-mot-minh-chung-ket, nhanh main.
+3. Chon Add file -> Upload files.
+4. Keo toan bo NOI DUNG BEN TRONG thu muc giai nen vao root repository; khong tai ZIP len.
+5. Giu nguyen cau truc assets/, data/ va cac tep goc.
+6. Commit: Update KMM Final Frontend v1.0.4.
+7. Doi GitHub Pages deploy xong, mo game va nhan Ctrl+F5.
 
-Cac diem sua trong 1.0.2:
-- Nut BO CHON TAT CA va CHOT THU TU duoc giu hien thi trong moi tinh huong.
-- Khong co thanh cuon noi bo trong khung tinh huong.
-- Nhan vat va NPC khong bi lam mo khi di qua bang tinh huong.
-- Hai nut THI CHINH THUC / THI THU co hieu ung noi khoi khi hover/focus/nhan.
-- Da bo nut TAM DUNG va phim Space tam dung; dong ho chay lien tuc.
-
-Luu y: day van la frontend DEMO; Cloudflare Worker va Google Apps Script chua ket noi. Khong su dung de to chuc thi/trao giai truoc khi hoan tat backend va kiem thu nghiem thu.
+V1.0.4 yeu cau Apps Script API v1.0.1 da deploy. Khong thay doi Worker va bien moi truong neu Health API da tra ve kmm-finalist-api-1.0.1.

@@ -1,12 +1,6 @@
-/* Frontend test configuration only. Production authentication moves to the private API. */
+/* KMM Vòng chung kết – API-connected frontend. No API secret is stored here. */
 window.KMM_CONFIG = {
-  mode: "dev-local",
-  apiBase: "",
-  demoCode: "PHAMTHANHTUNGKMM2026",
-  demoContestant: {
-    fullName: "Phạm Thanh Tùng",
-    className: "Nhóm kiểm thử",
-    school: "Ban Tổ chức – Công an xã Châu Ninh"
-  },
-  version: "1.0.2"
+  mode: "api",
+  apiBase: "https://kmm-chungket-api.caxchauninh-hy.workers.dev",
+  version: "1.0.4"
 };

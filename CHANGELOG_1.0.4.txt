@@ -1,0 +1,12 @@
+KMM VONG CHUNG KET – FRONTEND API-CONNECTED V1.0.4
+
+- Ke thua toan bo gameplay, do hoa, vat ly, am thanh va tuong tac tu V1.0.2; giu ket noi API V1.0.3.
+- Giao dien NHAP MA DU THI: an rieng sprite nhan vat chinh; giu nen, khung dang nhap, truong ma, nut xac nhan, nut xep hang va nut am thanh.
+- Nut XEM BANG XEP HANG tren man hinh dang nhap co cung chieu rong va chieu cao voi nut XAC NHAN MA DU THI.
+- Bang xep hang co dung 10 cot theo thu tu: Hang; Ho va ten; Lop; Truong; Diem vong loai; Thoi gian vong loai; Diem vong chung ket; Thoi gian vong chung ket; Diem chung cuoc; Thoi gian chung cuoc.
+- Bang xep hang chi lay du lieu tu API leaderboard cua database OFFICIAL va chi co ket qua thi chinh thuc da hoan thanh. Thi thu va database DEV khong duoc dua vao bang.
+- Xep hang theo diem chung cuoc giam dan; neu bang diem, uu tien thoi gian chung cuoc ngan hon.
+- Khong doi schema Google Sheets, khong doi ten tab, khong xoa hay sua du lieu Contestants/Attempts/Answers/Results/TrialResults. Thay doi bang xep hang chi la cach trinh bay tren giao dien.
+- Tang Service Worker cache len v1-0-4.
+
+Backend prerequisite: Apps Script API v1.0.1 phai duoc deploy len Web App URL /exec hien tai truoc khi dung frontend nay. Cloudflare Worker va ba bien Production giu nguyen.

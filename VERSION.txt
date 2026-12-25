@@ -1,4 +1,3 @@
 KMM – VÒNG CHUNG KẾT
-Frontend release: 1.0.2
-Build: 2026-12-26
-Backend: pending separate Cloudflare Worker + Google Apps Script integration.
+Frontend API-connected release: 1.0.4
+Based on approved UI/gameplay V1.0.2 and API integration V1.0.3

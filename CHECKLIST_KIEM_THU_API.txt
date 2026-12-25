@@ -1,0 +1,15 @@
+CHECKLIST KIEM THU – KMM VONG CHUNG KET V1.0.4
+
+[ ] Man hinh nhap ma khong hien sprite nhan vat chinh.
+[ ] Nen va cac phan con lai cua man hinh nhap ma giu nguyen.
+[ ] Nut XEM BANG XEP HANG rong/cao bang nut XAC NHAN MA DU THI.
+[ ] Nhan vat van hien o man hinh chao mung va trong gameplay.
+[ ] Bang xep hang hien dung 10 cot, dung thu tu yeu cau.
+[ ] Chi ket qua thi chinh thuc da hoan thanh xuat hien.
+[ ] Ket qua thi thu va du lieu DEV khong xuat hien.
+[ ] Sap xep diem chung cuoc giam dan, thoi gian chung cuoc tang dan khi bang diem.
+[ ] Mo bang xep hang khong lam thay doi Contestants/Attempts/Answers/Results/TrialResults.
+[ ] Kiem tra tren PC va dien thoai ngang.
+[ ] Kiem tra API Health, verifyCode, submitAnswer, submitAttempt va khoi phuc reload.
+
+Backend prerequisite: Apps Script API v1.0.1 phai da deploy. Khong su dung de thi/trao giai truoc khi nghiem thu.

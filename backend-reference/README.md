@@ -1,7 +1,3 @@
-# Backend – Phase 2 (not connected in Demo)
+# Backend reference
 
-This GitHub Pages demo deliberately does not include production finalist codes or connect to the Round 1 backend.
-
-The Round 1 Worker and Apps Script source supplied in the conversation are reference material only. The final-round backend must be a separate deployment with new API endpoints and a separate spreadsheet. Do not replace the existing Round 1 Worker or `Code.gs`.
-
-Expected production operations: verifyCode/getContestant, getStatus, startTrial, startOfficial, saveProgress, submitAnswer, finishTrial, finishOfficial, leaderboard, health. Score calculation and attempt locking must be server-side.
+Frontend API-connected build uses the separate Cloudflare Worker and Google Apps Script deployed for the Final Round. The Worker URL is configured in `config.js`; no API secret is included in this public repository. Backend source stays private and is not included in this frontend package.

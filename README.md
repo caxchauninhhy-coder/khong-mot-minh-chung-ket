@@ -1,14 +1,25 @@
 # KHÔNG MỘT MÌNH – ĐI TÌM ĐẠI SỨ SỐ HỌC ĐƯỜNG – VÒNG CHUNG KẾT
 
-**Phiên bản frontend: 1.0.2**
+**Frontend API-connected: V1.0.4**
 
-Bản GitHub Pages riêng cho Vòng chung kết. Kế thừa bộ khung canvas 16:9, hệ chữ, sprite, chuyển động nền, nhân vật, NPC, tương tác vật lý, hiệu ứng âm thanh và bố cục thanh điều khiển từ Vòng 1. Sử dụng Background 2. Gameplay Vòng 2 gồm 10 tình huống, 50 cụm hành động và tổng điểm 1.000.
+Bản này giữ nguyên gameplay và tài nguyên V1.0.2, giữ kết nối API qua Cloudflare Worker, đồng thời tinh chỉnh màn hình nhập mã và bảng xếp hạng theo yêu cầu.
 
-## Cài đặt GitHub Pages
-Tải toàn bộ nội dung thư mục này lên thư mục gốc repository `khong-mot-minh-chung-ket`, sau đó chọn Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+## Thay đổi V1.0.4
+- Ẩn sprite nhân vật chính trên riêng màn hình nhập mã; nhân vật vẫn xuất hiện ở màn hình chào mừng và gameplay.
+- Nút “XEM BẢNG XẾP HẠNG” trên màn hình nhập mã có kích thước ngang nút “XÁC NHẬN MÃ DỰ THI”.
+- Bảng xếp hạng có 10 cột theo đúng thứ tự: Hạng, Họ và tên, Lớp, Trường, Điểm vòng loại, Thời gian vòng loại, Điểm vòng chung kết, Thời gian vòng chung kết, Điểm chung cuộc, Thời gian chung cuộc.
+- Dữ liệu bảng xếp hạng lấy từ API `leaderboard`, phía Apps Script chỉ đọc cơ sở dữ liệu OFFICIAL và chỉ các kết quả chính thức đã hoàn thành. Thi thử và DEV không xuất hiện.
 
-## Trạng thái triển khai
-Frontend đã sẵn sàng để kiểm thử giao diện trên GitHub Pages. Bản 1.0.2 giữ cố định thanh thao tác của câu hỏi, bỏ nút/cơ chế tạm dừng và bỏ làm mờ nhân vật khi đi qua khung tình huống. Backend Cloudflare Worker / Google Apps Script chưa được kết nối ở bản này. Dữ liệu thử nghiệm hiện được lưu trên trình duyệt; không sử dụng để tổ chức thi chính thức hoặc làm căn cứ trao giải cho đến khi hoàn tất xác thực máy chủ, chấm điểm máy chủ và kiểm thử nghiệm thu.
+## Ảnh hưởng dữ liệu hiện có
+Thay đổi thứ tự cột và cách trình bày trên giao diện không sửa cấu trúc Google Sheets. Các tab, cột và dữ liệu đã tạo được giữ nguyên. Apps Script hiện tại tính điểm chung cuộc = 60% điểm vòng loại + 40% điểm vòng chung kết; thời gian chung cuộc = 60% thời gian vòng loại + 40% thời gian vòng chung kết. Việc mở bảng xếp hạng có thể làm mới tab `Leaderboard` từ `Results` chính thức để tái tạo bảng tổng hợp, nhưng không xóa dữ liệu ở các tab nguồn.
 
-## Lưu ý bảo toàn Vòng 1
-Service Worker của Vòng chung kết chỉ quản lý cache có tiền tố `kmm-chung-ket-release-`, không xóa cache của trò chơi Vòng 1 trên cùng tên miền GitHub Pages.
+## Điều kiện backend
+- Apps Script API v1.0.1 phải được triển khai lên Web App `/exec`.
+- Cloudflare Worker `kmm-chungket-api` cần giữ nguyên `GAS_URL`, `KMM_API_SECRET`, `GAME_ORIGIN` trong Production.
+- Frontend không chứa API secret hoặc ma trận chấm điểm.
+
+## Cập nhật GitHub Pages
+Giải nén ZIP và tải toàn bộ nội dung bên trong vào root repository `khong-mot-minh-chung-ket`, giữ nguyên cấu trúc. Commit vào nhánh `main`; sau khi Pages triển khai xong, mở trang và nhấn Ctrl+F5.
+
+## Trạng thái
+Đây là bản tích hợp để kiểm thử đầu-cuối. Trước khi tổ chức thi và trao giải, cần nghiệm thu trên DEV: xác thực, giới hạn lượt, gửi từng câu, khôi phục sau reload, nộp bài, bảng xếp hạng, đồng thời xác nhận dữ liệu DEV và chính thức tách biệt.

@@ -4,14 +4,7 @@
     "ĐI TÌM ĐẠI SỨ SỐ HỌC ĐƯỜNG",
     "VÒNG CHUNG KẾT"
   ],
-  "version": "1.0.2",
-  "scoring": {
-    "completion": 10,
-    "perPriorityPair": 10,
-    "priorityPairsPerQuestion": 9,
-    "questions": 10,
-    "maxTotal": 1000
-  },
+  "version": "1.0.4",
   "questions": [
     {
       "id": 1,
@@ -40,60 +33,6 @@
           "text": "Nói với cha mẹ, thầy cô hoặc người lớn đáng tin cậy để được hỗ trợ ngay, kể cả khi em chưa gửi thông tin nào."
         }
       ],
-      "priorityGroups": [
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T5"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T1"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T4",
-          "T5"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T4",
-          "T3"
-        ],
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T4",
-          "T1"
-        ],
-        [
-          "T5",
-          "T3"
-        ],
-        [
-          "T5",
-          "T1"
-        ],
-        [
-          "T3",
-          "T1"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -123,60 +62,6 @@
           "text": "Cùng người lớn lưu thông tin liên quan, báo cáo tài khoản và chặn liên hệ sau khi đã giữ những thông tin cần thiết."
         }
       ],
-      "priorityGroups": [
-        [
-          "T4",
-          "T2"
-        ],
-        [
-          "T1"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T5"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T4",
-          "T1"
-        ],
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T4",
-          "T3"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T4",
-          "T5"
-        ],
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T1",
-          "T3"
-        ],
-        [
-          "T1",
-          "T5"
-        ],
-        [
-          "T3",
-          "T5"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -206,60 +91,6 @@
           "text": "Không chuyển tiền, không gửi thêm ảnh, không thương lượng hoặc đáp trả; không làm theo bất kỳ yêu cầu gặp mặt nào."
         }
       ],
-      "priorityGroups": [
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T4"
-        ],
-        [
-          "T1"
-        ],
-        [
-          "T3"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T5",
-          "T4"
-        ],
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T5",
-          "T1"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T5",
-          "T3"
-        ],
-        [
-          "T4",
-          "T1"
-        ],
-        [
-          "T4",
-          "T3"
-        ],
-        [
-          "T1",
-          "T3"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -289,60 +120,6 @@
           "text": "Cùng người lớn báo cáo bài đăng, đề nghị gỡ nội dung và phối hợp với nhà trường để ngăn việc tiếp tục chế giễu."
         }
       ],
-      "priorityGroups": [
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T1"
-        ],
-        [
-          "T5"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T4",
-          "T3"
-        ],
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T4",
-          "T1"
-        ],
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T4",
-          "T5"
-        ],
-        [
-          "T3",
-          "T1"
-        ],
-        [
-          "T3",
-          "T5"
-        ],
-        [
-          "T1",
-          "T5"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -372,60 +149,6 @@
           "text": "Khi đã xác định chưa có sự đồng ý rõ ràng hoặc video có thể làm bạn tổn thương, đề nghị người gửi xóa bản nháp và dừng phát tán; nếu đã lan rộng, nhờ người lớn hỗ trợ."
         }
       ],
-      "priorityGroups": [
-        [
-          "T1",
-          "T2"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T4"
-        ],
-        [
-          "T5"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T1",
-          "T3"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T1",
-          "T4"
-        ],
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T1",
-          "T5"
-        ],
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T3",
-          "T4"
-        ],
-        [
-          "T3",
-          "T5"
-        ],
-        [
-          "T4",
-          "T5"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -455,60 +178,6 @@
           "text": "Sau khi đã có cách khắc phục, tôn trọng mong muốn của người bị ảnh hưởng, không nhắc lại câu chuyện để đùa cợt và không tái diễn."
         }
       ],
-      "priorityGroups": [
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T4"
-        ],
-        [
-          "T1"
-        ],
-        [
-          "T5"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T3",
-          "T4"
-        ],
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T3",
-          "T1"
-        ],
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T3",
-          "T5"
-        ],
-        [
-          "T4",
-          "T1"
-        ],
-        [
-          "T4",
-          "T5"
-        ],
-        [
-          "T1",
-          "T5"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -538,60 +207,6 @@
           "text": "Lắng nghe, động viên bạn; không đổ lỗi, không hỏi dồn hoặc yêu cầu bạn xem lại hình ảnh để chứng minh sự việc."
         }
       ],
-      "priorityGroups": [
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T1"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T4"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T5",
-          "T1"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T5",
-          "T3"
-        ],
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T5",
-          "T4"
-        ],
-        [
-          "T1",
-          "T3"
-        ],
-        [
-          "T1",
-          "T4"
-        ],
-        [
-          "T3",
-          "T4"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -621,60 +236,6 @@
           "text": "Nếu chưa tìm được người hỗ trợ phù hợp hoặc cần tư vấn bảo vệ trẻ em, nhờ người lớn kết nối Tổng đài 111."
         }
       ],
-      "priorityGroups": [
-        [
-          "T1"
-        ],
-        [
-          "T2"
-        ],
-        [
-          "T3",
-          "T4"
-        ],
-        [
-          "T5"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T1",
-          "T2"
-        ],
-        [
-          "T1",
-          "T3"
-        ],
-        [
-          "T1",
-          "T4"
-        ],
-        [
-          "T1",
-          "T5"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T3",
-          "T5"
-        ],
-        [
-          "T4",
-          "T5"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -704,60 +265,6 @@
           "text": "Nếu vẫn chưa được hỗ trợ hoặc cần tư vấn bảo vệ trẻ em, đề nghị người lớn cùng liên hệ Tổng đài 111."
         }
       ],
-      "priorityGroups": [
-        [
-          "T2",
-          "T1"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T4"
-        ],
-        [
-          "T5"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T1",
-          "T3"
-        ],
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T1",
-          "T4"
-        ],
-        [
-          "T2",
-          "T5"
-        ],
-        [
-          "T1",
-          "T5"
-        ],
-        [
-          "T3",
-          "T4"
-        ],
-        [
-          "T3",
-          "T5"
-        ],
-        [
-          "T4",
-          "T5"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     },
     {
@@ -787,60 +294,6 @@
           "text": "Không chia sẻ ảnh chụp màn hình, không bình luận suy đoán và không kéo thêm người vào cuộc tìm kiếm danh tính."
         }
       ],
-      "priorityGroups": [
-        [
-          "T1",
-          "T5"
-        ],
-        [
-          "T2"
-        ],
-        [
-          "T3"
-        ],
-        [
-          "T4"
-        ]
-      ],
-      "scoringPairs": [
-        [
-          "T1",
-          "T2"
-        ],
-        [
-          "T5",
-          "T2"
-        ],
-        [
-          "T1",
-          "T3"
-        ],
-        [
-          "T5",
-          "T3"
-        ],
-        [
-          "T1",
-          "T4"
-        ],
-        [
-          "T5",
-          "T4"
-        ],
-        [
-          "T2",
-          "T3"
-        ],
-        [
-          "T2",
-          "T4"
-        ],
-        [
-          "T3",
-          "T4"
-        ]
-      ],
-      "answerExplanation": "",
       "maxScore": 100
     }
   ]

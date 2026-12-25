@@ -1,0 +1,15 @@
+KMM VONG CHUNG KET – FRONTEND API-CONNECTED V1.0.3
+
+- Giu nguyen giao dien/gameplay V1.0.2; chi thay lop du lieu.
+- Dang nhap goi Worker verifyCode; thong tin thi sinh lay tu Apps Script. Khong con hardcode DEV code/ho so trong frontend config.
+- startAttempt tao/ khoi phuc luot thi tren may chu; backend quyet dinh gioi han thi that/thi thu va DEV khong gioi han.
+- saveProgress dong bo lua chon, thu tu hien tai, dap an da chot va thoi gian len Apps Script; localStorage chi la ban sao phuc hoi.
+- submitAttempt gui 10 thu tu len may chu; Apps Script tu cham diem theo SCORING_PAIRS, khong tin diem do client gui.
+- Bang xep hang lay tu API; hien diem/thoi gian vong loai, vong chung ket va chung cuoc 60/40.
+- Neu submit khong thanh cong, giu nguyen bai thi va hien nut GUI LAI KET QUA; khong cho bat dau luot moi.
+- Tang cache Service Worker len v1-0-3.
+
+Luu y: day la ban API-connected de kiem thu. Chua duoc coi la ban thi chinh thuc cho den khi nghiem thu, kiem tra bao mat va thoi gian.
+
+- Tinh nang scoring: gui tung thu tu cau len Apps Script; server tra ve diem cau va diem cong don cho thi chinh thuc. Ma tran cham diem duoc giu rieng trong Apps Script; da loai bo scoringPairs/priorityGroups/answerExplanation khoi JSON public.
+- Nop bai cuoi chi gui attemptId/code/thoi gian; Apps Script chi chap nhan du 10 cau da duoc server tiep nhan.
