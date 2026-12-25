@@ -1,0 +1,11 @@
+KMM VONG CHUNG KET – FRONTEND RELEASE 1.0.2
+
+- Sua bo cuc khung tinh huong: khu vuc nut thao tac duoc giu hien thi o cuoi khung; nut BO CHON TAT CA va CHOT THU TU khong bi cat mat tren PC/di dong ngang.
+- Khong su dung thanh cuon noi bo; toi uu lai chieu cao, khoang cach va kich thuoc the hanh dong de uu tien hien thi tron ven.
+- Them co che an toan chuyen tinh huong neu hoat canh vat ly ket thuc bat thuong, tranh bi dung luong o mot tinh huong.
+- Bo hoan toan co che lam mo nhan vat/NPC khi sprite di qua vung khung tinh huong; giu nguyen alpha cua hoat canh dap/bat bay/roi.
+- Them hieu ung noi khoi, sang va nhan khi hover/focus/nhan vao hai nut THI CHINH THUC va THI THU.
+- Xoa nut TAM DUNG, logic tam dung va phim Space tam dung; dong ho thi luon chay lien tuc.
+- Tang cache version Service Worker len v1-0-2 de trinh duyet nhan bo tai nguyen moi sau khi deploy.
+
+Backend Cloudflare Worker / Google Apps Script van chua ket noi trong goi frontend nay.

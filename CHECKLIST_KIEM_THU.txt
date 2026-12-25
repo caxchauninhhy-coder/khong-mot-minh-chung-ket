@@ -1,35 +1,24 @@
-CHECKLIST KIEM THU – KMM VONG CHUNG KET 1.0.1
+CHECKLIST KIEM THU – KMM VONG CHUNG KET 1.0.2
 
-GIAO DIEN / TAI NGUYEN
-[ ] Ten game dung 3 dong: KHONG MOT MINH / DI TIM DAI SU SO HOC DUONG / VONG CHUNG KET
-[ ] Background 2, duong chay, sprite nhan vat va NPC dung tai nguyen Vong 1
-[ ] Font Segoe UI / Arial / Tahoma thong nhat Vong 1
-[ ] PHIEN BAN 1.0.1; khong hien ma DEV tren giao dien
-[ ] Khung tinh huong khong co thanh cuon noi bo, 5 the va 5 o thu tu deu hien day du
-[ ] Nut am thanh va tam dung nam o helpbar duoi san choi
+GIAO DIEN / BO CUC
+[ ] PHIEN BAN 1.0.2 hien thi dung; khong hien ma DEV cho thi sinh.
+[ ] Khung tinh huong khong co thanh cuon noi bo.
+[ ] Nut BO CHON TAT CA va CHOT THU TU luon hien thi day du, khong bi cat o cuoi khung.
+[ ] Hoan thanh du 5 lua chon va bam CHOT THU TU thi chuyen sang tinh huong tiep theo.
+[ ] Kiem tra rieng tinh huong 4 va cac tinh huong co NPC bay.
+[ ] Hover/focus/nhan vao THI CHINH THUC va THI THU co hieu ung noi khoi/sang.
+[ ] Khong con nut TAM DUNG; Space khong dung dong ho.
 
 NHAN VAT / VAT LY / AM THANH
-[ ] Nhan vat chinh dung sat ben trai khung tinh huong
-[ ] NPC dung sat ben phai khung tinh huong
-[ ] NPC tiep can, nhan vat nhay theo quy dao, tiep xuc, dap/bat bay, roi va quay lai nhu Vong 1
-[ ] Am thanh npc_collision va player_squash phat dung thoi diem
-[ ] Sau khi cham NPC phat ngau nhien mot file thuyet minh LV3/LV4/LV5
-[ ] Nhan vat va NPC khong che noi dung; alpha giam khi di qua khung tinh huong nhu Vong 1
+[ ] Nhan vat chinh va NPC giu sprite, vi tri neo, quy dao va tuong tac vat ly nhu Vong 1.
+[ ] Nhan vat va NPC khong bi lam mo khi di qua vung khung tinh huong.
+[ ] Am thanh va thuyet minh tiep tuc hoat dong sau moi lan chot thu tu.
 
-TUONG TAC / DIEM
-[ ] Hover chuot co hieu ung noi khoi/sang
-[ ] Click chuot va cham cam ung co hieu ung noi khoi/sang
-[ ] Chon lai the da chon thi bo chon va cac the tu don lai
-[ ] Thi thu khong hien diem cong don; chi hien tong diem khi ket thuc
-[ ] Thi chinh thuc hien diem cong don sau moi tinh huong
-[ ] DEV khong gioi han luot; du lieu DEV tach rieng
-[ ] Bang xep hang co nut o man hinh dang nhap va ket qua
+THIET BI
+[ ] PC Chrome/Coc Coc o do phan giai 1366x768.
+[ ] PC man hinh thap 1280x720.
+[ ] Dien thoai xoay ngang Android/iOS.
+[ ] iPad ngang.
+[ ] Ctrl+F5 sau deploy; kiem tra Service Worker nhan cache v1-0-2.
 
-KIEM TRA MOI TRUONG
-[ ] GitHub Pages PC (Chrome/Coc Coc)
-[ ] Dien thoai xoay ngang (Android/iOS)
-[ ] iPad ngang
-[ ] Ctrl+F5 va tai lai trang giua bai thi
-[ ] Service Worker Vong 2 khong xoa cache Vong 1
-
-Luu y: frontend chua ket noi Cloudflare Worker va Google Apps Script. Chua dung lam ky thi chinh thuc/trao giai cho den khi backend, xac thuc, tinh diem phia may chu va bang xep hang duoc tich hop, kiem thu.
+Luu y: frontend chua ket noi Cloudflare Worker va Google Apps Script. Khong dung goi nay de to chuc thi chinh thuc/trao giai truoc khi tich hop va nghiem thu backend.

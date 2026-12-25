@@ -8,5 +8,5 @@ window.KMM_CONFIG = {
     className: "Nhóm kiểm thử",
     school: "Ban Tổ chức – Công an xã Châu Ninh"
   },
-  version: "1.0.1"
+  version: "1.0.2"
 };

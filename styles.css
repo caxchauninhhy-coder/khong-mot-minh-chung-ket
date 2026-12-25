@@ -18,7 +18,7 @@ body{display:flex;justify-content:center;align-items:center;padding:12px}
 .hud-chip{background:#102945e8;border:2px solid #6085a7;border-radius:9px;padding:6px 12px;display:flex;align-items:center;gap:8px;font-weight:900;text-shadow:1px 2px #14263a;font-size:clamp(11px,1.8vw,18px);box-shadow:0 3px 0 #0003;white-space:nowrap}
 .hud-score{background:#102f59;color:#ffe15d}
 .smallbtn{border:1px solid #8eacc9;background:#173e66;color:#fff;border-radius:8px;padding:7px 11px;font-size:11px;font-weight:900;cursor:pointer}
-.helpbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:7px;color:#c4d7eb;font-size:11px}.pause-btn{display:inline-block}
+.helpbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:7px;color:#c4d7eb;font-size:11px}
 .overlay{position:absolute;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:12px;background:#07172bd9}
 .panel{width:min(680px,96%);max-height:94%;overflow:auto;background:linear-gradient(#fff7df,#f1dfb6);color:#142d49;border:4px solid #315b84;border-radius:14px;padding:clamp(12px,2.4vw,24px);text-align:center;box-shadow:0 7px 0 #132c49}
 .panel-eyebrow{font-size:10px;letter-spacing:.12em;color:#58728b;font-weight:900}
@@ -137,7 +137,6 @@ body{display:flex;align-items:center;justify-content:center;padding:0}
 .smallbtn{border:1px solid #8eacc9;background:#173e66;color:#fff;border-radius:8px;padding:7px 12px;font-size:clamp(9px,.85vw,12px);font-weight:900;box-shadow:0 3px 0 #0a2946}
 .smallbtn:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 5px 0 #0a2946,0 0 0 2px #ffe6a0,0 0 14px #ffd45c66}
 .smallbtn:active{transform:translateY(1px);box-shadow:0 1px 0 #0a2946}
-.pause-btn[hidden]{display:none!important}
 .leaderboard-panel{width:min(940px,94%)}
 .leaderboard-body{max-height:55vh;overflow:auto;background:#fff9e9;border-radius:9px;margin:10px 0;padding:8px;color:#17314d;text-align:left}
 .leaderboard-table{width:100%;border-collapse:collapse;font-size:clamp(11px,1vw,14px)}
@@ -227,4 +226,55 @@ body{display:flex;align-items:center;justify-content:center;padding:0}
  .slot-excerpt{font-size:6.5px}
  .question-controls{margin-top:2px}
  .secondary-btn,.confirm-btn{padding:3px 5px;font-size:7px}
+}
+
+/* 1.0.2: reserve a permanent action footer; the situation never hides its controls. */
+.question-panel{
+  top:3.5%!important;height:93%!important;max-height:93%!important;
+  display:flex;flex-direction:column;overflow:hidden!important;
+  padding:clamp(9px,1vw,15px)!important;gap:0;
+}
+.question-panel>.panel-topline,.question-panel>.question-title,.question-panel>.question-subtitle,
+.question-panel>.story-box,.question-panel>.instruction-line,.question-panel>.cards-heading,
+.question-panel>.sequence-area,.question-panel>.question-controls{flex:0 0 auto;min-width:0}
+.question-panel>.story-box{padding:clamp(6px,.65vw,10px) clamp(8px,.85vw,13px)}
+.question-panel>.story-box p{line-height:1.22}
+.question-panel>.instruction-line{margin:6px 0 4px}
+.question-panel>.cards-heading{margin-bottom:4px}
+.question-panel>.action-grid{flex:1 1 auto;min-height:0;grid-template-rows:repeat(3,minmax(0,1fr));gap:clamp(4px,.45vw,7px)}
+.question-panel .action-card{min-height:0;height:100%;align-items:center;padding:clamp(5px,.55vw,8px)}
+.question-panel .action-text{line-height:1.18}
+.question-panel>.sequence-area{margin-top:6px;padding:6px}
+.question-panel .sequence-slot{min-height:clamp(32px,3.7vh,45px)}
+.question-panel>.question-controls{
+  position:relative;z-index:12;display:flex;flex:0 0 auto;visibility:visible!important;
+  opacity:1!important;pointer-events:auto!important;margin-top:6px;padding:5px 0 2px;
+  background:linear-gradient(#f3e4bd,#f1dfb6);
+}
+.question-panel>.question-controls button{display:inline-flex;align-items:center;justify-content:center;min-height:34px}
+.mode-card{transition:transform .14s ease,box-shadow .14s ease,filter .14s ease,border-color .14s ease;box-shadow:0 5px 0 #123a5b,0 2px 7px #0a294633}
+.mode-card:hover:not(:disabled),.mode-card:focus-visible:not(:disabled){transform:translateY(-4px);filter:brightness(1.1);border-color:#ffe28a;box-shadow:0 9px 0 #123a5b,0 0 0 3px #ffe28a,0 0 20px #ffcf4f88;outline:none}
+.mode-card:active:not(:disabled){transform:translateY(1px);box-shadow:0 2px 0 #123a5b,0 0 0 2px #ffe28a}
+.mode-card:focus-visible:not(:disabled){outline:3px solid #ffd45c;outline-offset:3px}
+@media(max-width:900px) and (orientation:landscape){
+ .question-panel{top:2.5%!important;height:95%!important;max-height:95%!important;padding:5px 7px!important}
+ .question-panel>.question-title{font-size:clamp(13px,1.8vw,20px);margin:3px 0 1px}
+ .question-panel>.question-subtitle{font-size:clamp(8px,.95vw,11px);margin-bottom:3px}
+ .question-panel>.story-box{padding:4px 6px}
+ .question-panel>.story-box p{font-size:clamp(9px,1.1vw,12px);line-height:1.16}
+ .question-panel>.instruction-line{font-size:clamp(9px,1vw,11px);margin:4px 0 2px}
+ .question-panel>.cards-heading{font-size:clamp(8px,.9vw,10px);margin-bottom:2px}
+ .question-panel>.action-grid{gap:3px}
+ .question-panel .action-card{padding:3px 4px}
+ .question-panel .action-text{font-size:clamp(8px,1.05vw,12px);line-height:1.12}
+ .question-panel>.sequence-area{margin-top:3px;padding:3px}
+ .question-panel .sequence-slot{min-height:clamp(22px,3.2vh,32px);padding:2px 3px}
+ .question-panel>.question-controls{margin-top:3px;padding:3px 0 1px}
+ .question-panel>.question-controls button{min-height:27px;font-size:clamp(7px,.8vw,9px);padding:4px 7px}
+}
+@media(max-width:650px) and (orientation:landscape){
+ .question-panel{width:88%!important}
+ .question-panel>.story-box p{font-size:clamp(8px,1.25vw,10px)}
+ .question-panel .action-text{font-size:clamp(7px,1.2vw,9px)}
+ .question-panel .sequence-slot{min-height:21px}
 }
