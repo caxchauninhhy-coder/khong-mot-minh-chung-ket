@@ -1,0 +1,19 @@
+KMM VONG CHUNG KET – OFFLINE-FIRST V1.1.0
+
+- Tái cấu trúc từ API call per question sang offline-first.
+- verifyCode online lúc nhập mã; startAttempt online khi chọn hình thức thi.
+- 10 tình huống chạy offline, không gọi API khi chọn/chốt câu.
+- IndexedDB lưu tiến trình, đáp án cục bộ và thời gian; localStorage làm dự phòng.
+- Một POST submitOfflineAttempt ở cuối bài gửi đủ 10 thứ tự lựa chọn.
+- Server chấm 10 tình huống bằng ma trận bí mật trong Apps Script.
+- DEV official/trial vẫn ghi riêng vào DEV spreadsheet dựa trên database của mã dự thi.
+- Bảng xếp hạng chỉ truy vấn Official database.
+- Giữ nguyên giao diện/gameplay/assets, hiệu ứng vật lý, background 2, âm thanh, NPC.
+- HUD điểm hiển thị CHỜ CHẤM trong lúc thi để không lộ ma trận/điểm từng câu; tổng điểm chỉ hiện sau server chấm.
+- Cloudflare Worker không cần thay đổi; giữ ba biến môi trường hiện tại.
+
+
+GOP TU V1.0.6
+- Da doi chieu va giu nguyen styles.css cua V1.0.6 (hash giong hoan toan), assets sprites/audio va data/questions.json.
+- Giữ HUD desktop: top 0.45%, score chip can giua, question panel top 5.6%; mobile landscape khong bi thay doi.
+- Thay rieng co che diem tung cau bang CHO CHAM de giu kin ma tran diem tren server, phu hop kien truc offline-first.

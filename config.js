@@ -1,6 +1,6 @@
-/* KMM Vòng chung kết – API-connected frontend. No API secret is stored here. */
+/* KMM Vòng chung kết – Offline-first. API secret stays in Cloudflare Worker. */
 window.KMM_CONFIG = {
-  mode: "api",
+  mode: "offline-first",
   apiBase: "https://kmm-chungket-api.caxchauninh-hy.workers.dev",
-  version: "1.0.5"
+  version: "1.1.0"
 };

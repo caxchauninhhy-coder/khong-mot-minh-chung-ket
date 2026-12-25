@@ -1,0 +1,25 @@
+KMM VONG CHUNG KET – BAN GOP V1.0.6 + V1.1.0
+PHIEN BAN PHAT HANH: V1.1.0 OFFLINE-FIRST (MERGED)
+
+PHAN KE THUA TU V1.0.6
+- Giu nguyen styles.css 100% (SHA-256 trung khop voi V1.0.6).
+- Giu nguyen sprites, audio, background 2, 10 tinh huong, 50 cum hanh dong va bo cuc gameplay.
+- Giu HUD PC da sua: TINH HUONG / DIEM / THOI GIAN sat mep tren; diem o giua; khung tinh huong khong bi HUD che.
+- Giu tuong tac vat ly, NPC, hoat anh, am thanh, nut am thanh, nut xem bang xep hang va bang xep hang 10 cot.
+- Nhan vat chinh an tren man hinh dang nhap, chao mung, bang xep hang, ket qua; hien trong gameplay.
+
+PHAN TAI CAU TRUC THEO V1.1.0
+- Online: xac thuc ma du thi (verifyCode) va cap luot thi (startAttempt).
+- Offline: ca 10 tinh huong chay tren thiet bi; khong goi API tung cau.
+- Luu tien trinh/thu tu lua chon/thoi gian trong IndexedDB; localStorage la du phong.
+- Hoan thanh: dong goi 10 cau va gui 01 POST submitOfflineAttempt.
+- Apps Script giu ma tran cham diem rieng tu va tu cham toan bai; diem tong chi hien sau khi server tra ket qua.
+- Neu mat mang khi nop: luu trang thai pending, giu attemptId va cho gui lai an toan.
+- DEV co the mo ca Thi chinh thuc va Thi thu; ca hai luon ghi vao DEV spreadsheet. DEV khong xuat hien tren bang xep hang Official.
+
+QUAN TRONG
+- ZIP nay la GITHUB PUBLIC; chi upload noi dung trong goi GitHub-only len repository.
+- KHONG upload Code.gs, scoring matrix, danh sach thi sinh/mã thi, worker.js hoac Full Kit len GitHub Public.
+- Apps Script phai duoc cap nhat len API v1.1.0 truoc khi thay frontend GitHub.
+- Cloudflare Worker hien tai khong can thay neu Health API da hoat dong va 3 bien Production van dung.
+- Thoi gian offline do trinh duyet bao cao co the bi can thiep; khong the cam ket chong sua tuyet doi. Can giam sat truc tiep.

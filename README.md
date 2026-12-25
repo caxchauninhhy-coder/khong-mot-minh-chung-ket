@@ -1,25 +1,29 @@
 # KHÔNG MỘT MÌNH – ĐI TÌM ĐẠI SỨ SỐ HỌC ĐƯỜNG – VÒNG CHUNG KẾT
 
-**Frontend API-connected: V1.0.5**
+**V1.1.0 OFFLINE-FIRST – MERGED RELEASE (V1.0.6 + V1.1.0)**
 
-Bản này giữ nguyên gameplay và tài nguyên V1.0.2, giữ kết nối API qua Cloudflare Worker, đồng thời tinh chỉnh màn hình nhập mã và bảng xếp hạng theo yêu cầu.
+Bản này kết hợp giao diện/gameplay đã chốt ở V1.0.6 với kiến trúc dữ liệu OFFLINE-FIRST V1.1.0.
 
-## Thay đổi V1.0.5
-- Ẩn sprite nhân vật chính trên riêng màn hình nhập mã; nhân vật vẫn xuất hiện ở màn hình chào mừng và gameplay.
-- Nút “XEM BẢNG XẾP HẠNG” trên màn hình nhập mã có kích thước ngang nút “XÁC NHẬN MÃ DỰ THI”.
-- Bảng xếp hạng có 10 cột theo đúng thứ tự: Hạng, Họ và tên, Lớp, Trường, Điểm vòng loại, Thời gian vòng loại, Điểm vòng chung kết, Thời gian vòng chung kết, Điểm chung cuộc, Thời gian chung cuộc.
-- Dữ liệu bảng xếp hạng lấy từ API `leaderboard`, phía Apps Script chỉ đọc cơ sở dữ liệu OFFICIAL và chỉ các kết quả chính thức đã hoàn thành. Thi thử và DEV không xuất hiện.
+## Phần giao diện kế thừa V1.0.6
+- Giữ nguyên `styles.css` byte-for-byte (SHA-256 trùng với V1.0.6), bao gồm HUD PC đã căn sát mép trên và đẩy khung tình huống xuống để không che tiêu đề.
+- Giữ nguyên toàn bộ sprites, audio, Background 2, chuyển động nhân vật/NPC, tương tác vật lý, hiệu ứng và responsive.
+- Giữ bảng xếp hạng 10 cột; chỉ hiển thị kết quả thi chính thức.
+- Nhân vật chính chỉ xuất hiện trong gameplay.
 
-## Ảnh hưởng dữ liệu hiện có
-Thay đổi thứ tự cột và cách trình bày trên giao diện không sửa cấu trúc Google Sheets. Các tab, cột và dữ liệu đã tạo được giữ nguyên. Apps Script hiện tại tính điểm chung cuộc = 60% điểm vòng loại + 40% điểm vòng chung kết; thời gian chung cuộc = 60% thời gian vòng loại + 40% thời gian vòng chung kết. Việc mở bảng xếp hạng có thể làm mới tab `Leaderboard` từ `Results` chính thức để tái tạo bảng tổng hợp, nhưng không xóa dữ liệu ở các tab nguồn.
+## Kiến trúc OFFLINE-FIRST
+1. Online xác thực mã dự thi.
+2. Online cấp/resume lượt thi một lần.
+3. 10 tình huống chạy offline; không gọi API từng câu.
+4. Lưu tiến trình trong IndexedDB, localStorage dự phòng.
+5. Hoàn thành bài: gửi duy nhất một gói `submitOfflineAttempt`.
+6. Apps Script giữ ma trận chấm riêng tư và trả điểm tổng sau khi chấm.
+7. Nộp thất bại do mất mạng: bài ở trạng thái pending và có thể gửi lại cùng `attemptId`.
 
-## Điều kiện backend
-- Apps Script API v1.0.1 phải được triển khai lên Web App `/exec`.
-- Cloudflare Worker `kmm-chungket-api` cần giữ nguyên `GAS_URL`, `KMM_API_SECRET`, `GAME_ORIGIN` trong Production.
-- Frontend không chứa API secret hoặc ma trận chấm điểm.
+## Điều kiện triển khai
+- Cập nhật Apps Script V1.1.0 trước khi tải frontend này lên GitHub.
+- Giữ nguyên hai Google Sheets, các Script Properties và URL `/exec`; không chạy lại `setupKMMFinalistDatabases()`.
+- Cloudflare Worker `kmm-chungket-api` không cần thay đổi nếu Health API và 3 biến Production đang hoạt động.
+- Chỉ thư mục này được đưa lên GitHub Public. Không tải Full Kit hoặc Code.gs lên GitHub.
 
-## Cập nhật GitHub Pages
-Giải nén ZIP và tải toàn bộ nội dung bên trong vào root repository `khong-mot-minh-chung-ket`, giữ nguyên cấu trúc. Commit vào nhánh `main`; sau khi Pages triển khai xong, mở trang và nhấn Ctrl+F5.
-
-## Trạng thái
-Đây là bản tích hợp để kiểm thử đầu-cuối. Trước khi tổ chức thi và trao giải, cần nghiệm thu trên DEV: xác thực, giới hạn lượt, gửi từng câu, khôi phục sau reload, nộp bài, bảng xếp hạng, đồng thời xác nhận dữ liệu DEV và chính thức tách biệt.
+## Bảo mật và công bằng
+Ma trận điểm không có trong frontend. Khi đang offline, trò chơi chỉ hiển thị trạng thái chờ chấm; điểm tổng hiện sau khi máy chủ nhận bài. Thời gian đo trên thiết bị offline có thể bị chỉnh sửa bởi người kiểm soát thiết bị, vì vậy cần giám sát trực tiếp trong phòng thi.

@@ -1,0 +1,29 @@
+CHECKLIST NGHIỆM THU KMM OFFLINE-FIRST V1.1.0
+
+A. Khởi tạo
+[ ] Health API version kmm-finalist-api-1.1.0, official/dev true
+[ ] GitHub Pages V1.1.0 hiện đúng phiên bản
+[ ] Màn hình login báo đã tải đủ tài nguyên offline
+[ ] 10 câu, 50 cụm; không có SCORING_PAIRS trong frontend
+
+B. DEV
+[ ] Đăng nhập bằng mã kiểm thử DEV do Ban Tổ chức quản lý (mã không công khai trong repository)
+[ ] Bắt đầu Thi thử (online 1 lần)
+[ ] DevTools Network: không có request API khi chọn/bỏ chọn/chốt 10 tình huống
+[ ] Hoàn thành 10 câu khi online, một POST submitOfflineAttempt duy nhất
+[ ] Điểm 100–1000, thời gian trả về; ghi DEV TrialResults
+[ ] Thi chính thức ở DEV vẫn ghi DEV Results, không ghi Official
+[ ] Lượt DEV không bị giới hạn theo nút official/trial sau khi lượt trước hoàn tất
+
+C. Offline / khôi phục
+[ ] Ngắt Internet ngay sau khi bắt đầu lượt
+[ ] Hoàn thành 10 tình huống không cần Internet
+[ ] Mất mạng khi nộp: trạng thái PENDING, nút GỬI KẾT QUẢ hiện
+[ ] Ctrl+F5 giữa bài: nhập lại cùng mã khi offline, phục hồi đúng câu/thứ tự/thời gian
+[ ] Kết nối mạng lại: submit thành công, không cần chơi lại
+[ ] Gửi lại attemptId đã hoàn tất: alreadyCompleted, không ghi trùng
+
+D. Official / chỉ làm sau khi DEV đạt
+[ ] Official code chỉ ghi Official spreadsheet
+[ ] Mỗi contestant chỉ 1 official attempt; trial tối đa 3
+[ ] Leaderboard không xuất hiện DEV hoặc TrialResults
