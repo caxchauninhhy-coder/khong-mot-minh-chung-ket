@@ -1,8 +1,8 @@
 # KHÔNG MỘT MÌNH – ĐI TÌM ĐẠI SỨ SỐ HỌC ĐƯỜNG – VÒNG CHUNG KẾT
 
-**V1.1.0 OFFLINE-FIRST – MERGED RELEASE (V1.0.6 + V1.1.0)**
+**V1.1.1 – OFFLINE-FIRST MERGED (frontend mobile fix)**
 
-Bản này kết hợp giao diện/gameplay đã chốt ở V1.0.6 với kiến trúc dữ liệu OFFLINE-FIRST V1.1.0.
+Bản này kế thừa giao diện/gameplay V1.0.6 và kiến trúc OFFLINE-FIRST V1.1.0; V1.1.1 sửa riêng bố cục điện thoại ngang và kích thước nút trên màn hình kết quả.
 
 ## Phần giao diện kế thừa V1.0.6
 - Giữ nguyên `styles.css` byte-for-byte (SHA-256 trùng với V1.0.6), bao gồm HUD PC đã căn sát mép trên và đẩy khung tình huống xuống để không che tiêu đề.
@@ -27,3 +27,9 @@ Bản này kết hợp giao diện/gameplay đã chốt ở V1.0.6 với kiến 
 
 ## Bảo mật và công bằng
 Ma trận điểm không có trong frontend. Khi đang offline, trò chơi chỉ hiển thị trạng thái chờ chấm; điểm tổng hiện sau khi máy chủ nhận bài. Thời gian đo trên thiết bị offline có thể bị chỉnh sửa bởi người kiểm soát thiết bị, vì vậy cần giám sát trực tiếp trong phòng thi.
+
+
+## V1.1.1 – sửa riêng giao diện điện thoại ngang
+- Khắc phục vùng nút thao tác bị cắt trên điện thoại ngang; dùng bố cục lưới cố định, luôn giữ hai nút trong khung tình huống.
+- Nút Xem bảng xếp hạng và Quay lại ở màn hình kết quả có cùng kích thước.
+- Không thay đổi logic OFFLINE-FIRST hoặc cấu hình backend. PC và iPad màn hình rộng được giữ nguyên.

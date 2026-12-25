@@ -2,5 +2,5 @@
 window.KMM_CONFIG = {
   mode: "offline-first",
   apiBase: "https://kmm-chungket-api.caxchauninh-hy.workers.dev",
-  version: "1.1.0"
+  version: "1.1.1"
 };

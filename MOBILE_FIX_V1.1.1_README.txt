@@ -1,0 +1,17 @@
+HUONG DAN CAP NHAT GITHUB PAGES – V1.1.1
+
+- Giai nen ZIP va upload toan bo NOI DUNG trong ZIP vao root repository khong-mot-minh-chung-ket.
+- Ghi de file trung ten, commit vao nhanh main.
+- Commit message: Fix KMM mobile landscape layout v1.1.1.
+- Sau deploy, mo tren dien thoai, chon ngang va refresh / Ctrl+F5.
+
+Chi can cap nhat GitHub Pages. KHONG can sua Cloudflare Worker, Apps Script, Script Properties hay Google Sheets.
+
+Kiem thu:
+1. Mo tai khoan DEV.
+2. Bat dau thi va vao tinh huong 1.
+3. Chon du 5 cum; kiem tra 5 o thu tu hien thi.
+4. Xac nhan nut BO CHON TAT CA va CHOT THU TU deu nam trong khung va bam duoc.
+5. Bam CHOT THU TU, cho hoat anh ket thuc; phai sang tinh huong 2.
+6. Lap lai o mot tinh huong khac co noi dung cau chuyen dai hon.
+7. Tren man hinh ket qua, so sanh 2 nut XEM BANG XEP HANG / QUAY LAI: cung rong/cao.

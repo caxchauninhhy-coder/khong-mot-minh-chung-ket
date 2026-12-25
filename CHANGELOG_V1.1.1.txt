@@ -1,0 +1,11 @@
+KMM VONG CHUNG KET – V1.1.1 MOBILE LAYOUT FIX
+
+1. Khac phuc loi giao dien tren DIEN THOAI man hinh ngang: khung tinh huong bi cat mat khu vuc thu tu va hai nut thao tac.
+2. Dinh dang lai rieng question panel thanh luoi 9 hang: tieu de, cau chuyen, huong dan, 5 cum hanh dong, 5 o thu tu, va footer thao tac.
+3. Dua nut BO CHON TAT CA va CHOT THU TU vao hang footer co chieu cao co dinh, luon hien thi va bam duoc.
+4. Thu gon HUD, story, the hanh dong va o thu tu chi trong breakpoint dien thoai ngang (max-width 900px); PC va iPad man hinh rong khong bi ap dung.
+5. Tren man hinh ket qua, nut XEM BANG XEP HANG va QUAY LAI co cung chieu rong 200px va chieu cao 38px.
+6. Khong thay doi app.js, logic OFFLINE-FIRST, Apps Script, Cloudflare, API Secret, Google Sheets hoac quy tac cham diem.
+7. Tang Service Worker cache len v1-1-1 de trinh duyet nhan CSS moi.
+
+Ghi chu: Story va cum hanh dong duoc gioi han so dong tren dien thoai ngang de dam bao vung nut luon hien thi; noi dung day du van co trong file du lieu.

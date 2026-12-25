@@ -1,19 +1,13 @@
-HUONG DAN GITHUB PAGES – KMM V1.1.0 OFFLINE-FIRST (GOP V1.0.6 + V1.1.0)
+HUONG DAN CAP NHAT GITHUB PAGES – FRONTEND V1.1.1
 
-TRUOC KHI UPLOAD:
-1. Sao luu frontend V1.0.6 va Code.gs hien tai.
-2. Cap nhat Apps Script len API v1.1.0 va deploy New version truoc.
-3. Kiem tra Worker Health tra version kmm-finalist-api-1.1.0, official=true, dev=true.
-4. Khong chinh Cloudflare neu Worker Health da hoat dong va cac bien Production hien tai van dung.
-
-UPLOAD GITHUB:
-1. Giai nen goi GitHub-only.
+1. Giai nen goi GitHub V1.1.1 Mobile Fix.
 2. Mo repository khong-mot-minh-chung-ket, nhanh main.
-3. Add file -> Upload files.
-4. Tai TOAN BO NOI DUNG ben trong ZIP vao root repository; index.html phai nam truc tiep o root.
-5. Giu cau truc assets/ va data/. Ghi de file trung duong dan; neu GitHub khong tu xoa file frontend cu khong con su dung, chi xoa cac file cu khong con duoc tham chieu.
-6. Commit: Deploy KMM Offline-first merged v1.1.0.
-7. Cho GitHub Pages deploy xong; mo game va nhan Ctrl+F5.
-8. Man hinh dang nhap phai thong bao da tai du tai nguyen offline truoc khi cho bat dau thi.
+3. Chon Add file → Upload files.
+4. Tai len toan bo NOI DUNG trong ZIP vao root repository; giu nguyen thu muc assets/ va data/.
+5. Ghi de cac tep trung ten, khong xoa repository hoac thay doi Settings → Pages.
+6. Commit: Fix KMM phone landscape controls v1.1.1.
+7. Sau khi Pages deploy xong, mo game tren dien thoai, xoay ngang va tai lai trang (Ctrl+F5 neu dang test tren PC).
 
-CHI KIEM THU DEV truoc. Khong upload Full Kit, Code.gs, ma tran diem, danh sach ma du thi hoac worker.js len repository Public.
+BACKEND KHONG DOI: Apps Script API van la v1.1.0; Cloudflare Worker, GAS_URL, KMM_API_SECRET, GAME_ORIGIN va Google Sheets giu nguyen. Khong can Deploy lai Apps Script hay Cloudflare cho ban sua giao dien nay.
+
+Kiem thu tren dien thoai ngang: chon du 5 cum, xac nhan nut BO CHON TAT CA va CHOT THU TU hien day du, bam CHOT THU TU va chuyen duoc sang tinh huong tiep theo. Kiem tra nut XEM BANG XEP HANG va QUAY LAI tren man hinh diem tong co cung kich thuoc.

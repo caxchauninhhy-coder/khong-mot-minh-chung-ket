@@ -2,7 +2,7 @@ CHECKLIST NGHIỆM THU KMM OFFLINE-FIRST V1.1.0
 
 A. Khởi tạo
 [ ] Health API version kmm-finalist-api-1.1.0, official/dev true
-[ ] GitHub Pages V1.1.0 hiện đúng phiên bản
+[ ] GitHub Pages frontend V1.1.1 hiển thị đúng phiên bản
 [ ] Màn hình login báo đã tải đủ tài nguyên offline
 [ ] 10 câu, 50 cụm; không có SCORING_PAIRS trong frontend
 
@@ -27,3 +27,10 @@ D. Official / chỉ làm sau khi DEV đạt
 [ ] Official code chỉ ghi Official spreadsheet
 [ ] Mỗi contestant chỉ 1 official attempt; trial tối đa 3
 [ ] Leaderboard không xuất hiện DEV hoặc TrialResults
+
+
+KIEM TRA GIAO DIEN V1.1.1
+[ ] Dien thoai ngang: khung hien du 5 cum hanh dong, 5 o thu tu va 2 nut thao tac.
+[ ] Bam nut CHOT THU TU chuyen duoc sang tinh huong tiep theo.
+[ ] Man hinh diem tong: 2 nut XEM BANG XEP HANG va QUAY LAI cung rong/cao.
+[ ] PC va iPad man hinh rong khong thay doi bo cuc gameplay.

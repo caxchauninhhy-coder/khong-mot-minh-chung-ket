@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'kmm-chung-ket-release-';
-const CACHE_NAME = 'kmm-chung-ket-release-v1-1-0';
+const CACHE_NAME = 'kmm-chung-ket-release-v1-1-1';
 const APP_SHELL = [
   "./",
   "./index.html",
