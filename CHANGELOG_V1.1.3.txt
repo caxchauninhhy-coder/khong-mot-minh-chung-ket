@@ -1,0 +1,23 @@
+KMM VONG CHUNG KET – V1.1.3 PC CONTROLS FIX
+
+NGUYEN NHAN DA XAC DINH
+- app.js gan inline style display:block cho #questionPanel khi mo moi tinh huong.
+- Inline style nay ghi de display:flex cua CSS v1.0.2+ va lam vo hieu co che flex-column.
+- Khi noi dung tinh huong dai (dac biet cum hanh dong dai o Tinh huong 5), chieu cao noi dung tu nhien day .sequence-area va .question-controls xuong duoi phan bi overflow:hidden cat bo. Vi vay ca nut BO CHON TAT CA va CHOT THU TU bi khuat tren PC, khong phu thuoc trinh duyet.
+
+CACH SUA
+- Bo cac thao tac inline style.display='block' va style.display='none' tren #questionPanel; chi dung thuoc tinh hidden de an/hien.
+- Ep .question-panel ve display:flex/flex-direction:column tren cac thiet bi khong phai phone.
+- De .kmm-phone .question-panel tiep tuc su dung CSS Grid rieng (display:grid!important), khong thay doi bo cuc dien thoai.
+- Bo sung rule .question-panel[hidden] de dam bao panel an dung khi chuyen man hinh; khi bo hidden thi PC hien Flex, phone hien Grid.
+- Giu action-grid la flex item co min-height:0 va 3 hang grid co the co gian; footer controls co flex 0 0 auto va z-index rieng.
+
+KHONG THAY DOI
+- Khong sua data/questions.json, 10 tinh huong, 50 cum hanh dong, ma tran cham diem.
+- Khong sua quy tac tinh diem, thoi gian, offline-first, luu ket qua, API hay backend.
+- Khong sua Cloudflare Worker, Apps Script, API Secret hoac Google Sheets.
+- Khong sua sprite, background, NPC, animation, sound.
+
+PHIEN BAN
+- Frontend tang tu 1.1.2 len 1.1.3 de buoc trinh duyet tai bo CSS/JS moi.
+- Service Worker cache key tang len v1-1-3 de tranh cache cu.

@@ -20,3 +20,10 @@ Xem `CHANGELOG_V1.1.2.txt` và `GITHUB_UPLOAD_HUONG_DAN_V1.1.2.txt`.
 
 ### Lưu ý hiển thị toàn màn hình
 Trong tab trình duyệt, website chỉ có thể lấp đầy vùng nội dung mà trình duyệt cấp. Muốn ẩn thanh địa chỉ trên Android, hãy cài PWA và mở từ biểu tượng ứng dụng; trên iPhone hãy thêm vào Màn hình chính và mở từ biểu tượng để dùng chế độ standalone.
+
+
+## V1.1.3 – PC question controls fix
+- Sửa xung đột giữa `app.js` inline `display:block` và CSS `display:flex` của khung tình huống. Đây là nguyên nhân các nút `BỎ CHỌN TẤT CẢ` / `CHỐT THỨ TỰ` bị đẩy ra ngoài khung ở các tình huống có nội dung dài, đặc biệt tình huống 5.
+- Loại bỏ inline display toggles; điều khiển ẩn/hiện bằng thuộc tính `hidden`.
+- Ép flex-column cho PC/iPad; giữ nguyên grid riêng của điện thoại.
+- Không thay đổi bộ đề, đáp án, chấm điểm, OFFLINE-FIRST hoặc backend.

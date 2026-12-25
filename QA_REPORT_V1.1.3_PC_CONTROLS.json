@@ -1,0 +1,61 @@
+{
+  "version": "1.1.3",
+  "scope": "PC/laptop situation panel controls; phone grid regression check",
+  "root_cause": "app.js wrote inline display:block (and display:none) to #questionPanel, overriding the CSS flex-column layout and causing longer question content to push the controls outside the clipped panel.",
+  "changes": [
+    "Removed inline display mutations for #questionPanel; hidden attribute controls visibility.",
+    "Enforced flex-column layout for non-phone displays.",
+    "Kept .kmm-phone grid display rule independent and unchanged.",
+    "Bumped frontend, manifest and service-worker cache version to 1.1.3."
+  ],
+  "desktop_test": {
+    "engine": "Chromium headless",
+    "viewports": [
+      "1920x1080",
+      "1600x900",
+      "1366x768",
+      "1280x720",
+      "1024x768",
+      "1440x900"
+    ],
+    "situations_tested": 10,
+    "checks": [
+      "panel computed display is flex",
+      "clear-all button lies inside question panel",
+      "confirm-order button lies inside question panel",
+      "both controls are hit-testable at their centers"
+    ],
+    "result": "PASS all 60 viewport/situation combinations"
+  },
+  "phone_regression": {
+    "viewports": [
+      "844x390",
+      "667x375",
+      "568x320"
+    ],
+    "panel_display": "grid",
+    "checks": [
+      "clear-all visible inside panel",
+      "confirm-order visible inside panel"
+    ],
+    "result": "PASS"
+  },
+  "syntax_checks": {
+    "app.js": "PASS",
+    "sw.js": "PASS",
+    "config.js": "PASS"
+  },
+  "data_preservation": {
+    "questions_json_sha256_unchanged_from_1_1_2": true,
+    "backend_files_changed": false,
+    "scoring_or_questions_changed": false
+  },
+  "limitations": "Automated layout checks used Chromium. Firefox, Edge, Chrome and Cốc Cốc use the same standards-based CSS/DOM layout, but should be confirmed on the user PC after GitHub deployment.",
+  "visibility_regression": {
+    "desktop_hidden": "display:none",
+    "desktop_visible": "display:flex",
+    "phone_hidden": "display:none",
+    "phone_visible": "display:grid",
+    "result": "PASS"
+  }
+}
