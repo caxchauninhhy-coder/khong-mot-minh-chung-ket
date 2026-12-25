@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'kmm-chung-ket-release-';
-const CACHE_NAME = 'kmm-chung-ket-release-v1-1-1';
+const CACHE_NAME = 'kmm-chung-ket-release-v1-1-2';
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -8,6 +8,9 @@ const APP_SHELL = [
   "./app.js",
   "./data/questions.json",
   "./manifest.webmanifest",
+  "./assets/pwa/icon-192.png",
+  "./assets/pwa/icon-512.png",
+  "./assets/pwa/apple-touch-icon.png",
   "./assets/sprites/A01a.png",
   "./assets/sprites/A01b.png",
   "./assets/sprites/A01dead.png",

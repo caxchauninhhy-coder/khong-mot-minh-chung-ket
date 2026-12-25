@@ -1,0 +1,28 @@
+KMM VONG CHUNG KET – FRONTEND V1.1.2
+UNIVERSAL MOBILE DISPLAY + RANK TROPHIES
+
+A. DIEN THOAI IOS / ANDROID
+- Phan loai dien thoai dua tren user-agent, kha nang cam ung va kich thuoc man hinh thiet bi; khong chi dua vao breakpoint 900px.
+- Loai tru iPad/iPadOS khoi che do phone; PC va iPad tiep tuc dung bo cuc hien tai.
+- An thanh nhan dien thuong hieu tren dau va thanh huong dan o duoi tren dien thoai.
+- Mo rong san choi (Background 2 + canvas nhan vat/NPC) tran toan bo vung hien thi kha dung.
+- Dua nut Am thanh vao giua mep duoi san choi; tinh den safe-area tren iPhone co notch/home indicator.
+- Dung viewport-fit=cover, safe-area-inset, 100dvh va VisualViewport fallback de giam loi lech khi thanh dia chi trinh duyet an/hien.
+- Rieng phone landscape: bo cuc cau hoi co hang rieng cho tieu de, cau chuyen, 5 cum, 5 o thu tu, nut Bo chon va Chot thu tu.
+- Phone portrait: hien man hinh nhac xoay ngang; khong cat giao dien thi.
+- Bo sung PWA display_override fullscreen cho trinh duyet Android ho tro; standalone la phuong an fallback cho iOS.
+- Bo sung icon PWA 192/512 va Apple touch icon de ho tro cai len man hinh chinh.
+
+B. BANG XEP HANG – CUP THEO HANG
+- Hang 1: Cup_KimCuong.png.
+- Hang 2: Cup_Vang.png.
+- Hang 3: Cup_Bac.png.
+- Hang 4–5: Cup_Dong.png.
+- Hang 6–20: Cup_Sat.png.
+- Anh cup duoc thu nho thanh 1.25em, gan can giua voi chu so hang.
+- Cac sprite cup da co trong asset va APP_SHELL/offline asset list, khong phat sinh tai nguyen ben ngoai.
+
+C. BAO TOAN HE THONG
+- Khong thay doi app API calls, cong thuc cham diem, luong OFFLINE-FIRST, endpoint Cloudflare, Apps Script, Script Properties hay Google Sheets.
+- Khong doi IDB_NAME / IDB_STORE de giu nguyen bai thi dang luu cuc bo.
+- Chi nang STATIC_CACHE va Service Worker cache len v1-1-2.

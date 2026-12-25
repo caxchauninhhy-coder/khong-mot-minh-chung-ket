@@ -1,13 +1,21 @@
-HUONG DAN CAP NHAT GITHUB PAGES – FRONTEND V1.1.1
+CAP NHAT GITHUB PAGES – KMM V1.1.2
 
-1. Giai nen goi GitHub V1.1.1 Mobile Fix.
+1. Giai nen ZIP. Cac tep nam truc tiep trong root cua ZIP, khong co thu muc long ben ngoai.
 2. Mo repository khong-mot-minh-chung-ket, nhanh main.
-3. Chon Add file → Upload files.
-4. Tai len toan bo NOI DUNG trong ZIP vao root repository; giu nguyen thu muc assets/ va data/.
-5. Ghi de cac tep trung ten, khong xoa repository hoac thay doi Settings → Pages.
-6. Commit: Fix KMM phone landscape controls v1.1.1.
-7. Sau khi Pages deploy xong, mo game tren dien thoai, xoay ngang va tai lai trang (Ctrl+F5 neu dang test tren PC).
+3. Add file → Upload files; tai len toan bo noi dung ZIP vao root repository.
+4. Ghi de tep trung ten, giu nguyen assets/, data/, docs/ va cac sprite.
+5. Commit message: KMM v1.1.2 universal mobile and rank trophies.
+6. Sau khi Pages deploy, dong tab game cu va mo lai; tren PC co the Ctrl+F5.
 
-BACKEND KHONG DOI: Apps Script API van la v1.1.0; Cloudflare Worker, GAS_URL, KMM_API_SECRET, GAME_ORIGIN va Google Sheets giu nguyen. Khong can Deploy lai Apps Script hay Cloudflare cho ban sua giao dien nay.
+KHONG CAN sua Cloudflare Worker, Apps Script hay Google Sheets. API va API Secret giu nguyen.
 
-Kiem thu tren dien thoai ngang: chon du 5 cum, xac nhan nut BO CHON TAT CA va CHOT THU TU hien day du, bam CHOT THU TU va chuyen duoc sang tinh huong tiep theo. Kiem tra nut XEM BANG XEP HANG va QUAY LAI tren man hinh diem tong co cung kich thuoc.
+KIEM THU PHONE:
+- Mo tren Android va iPhone, xoay ngang.
+- Thanh brandbar/helpbar khong con chiem chieu cao; am thanh nam giua mep duoi.
+- Chon du 5 cum; 5 o thu tu va nut BO CHON TAT CA / CHOT THU TU phai hien du va bam duoc.
+- Bam CHOT THU TU, phai sang tinh huong tiep theo.
+- Mo Bang xep hang: hang 1–20 hien so + cup dung loai.
+
+FULLSCREEN PWA:
+- Android: neu muon an thanh dia chi trinh duyet, dung menu trinh duyet → Install app / Add to Home screen va mo icon game. Man hinh fullscreen phu thuoc trinh duyet va he dieu hanh ho tro.
+- iPhone: Safari → Share → Add to Home Screen → Add; mo tu icon tren Home Screen de co standalone. Trang web trong tab Safari/Chrome van co the hien thanh cong cu trinh duyet; website khong the tu an thanh nay.

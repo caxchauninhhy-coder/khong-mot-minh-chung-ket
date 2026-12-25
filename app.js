@@ -5,7 +5,7 @@ const COLORS=['#ee3c4d','#ff8b30','#f6c832','#27a96a','#2675e8'];
 const NPC_TYPES=['A01','G01','A02','G02','A03','G03'];
 const IDB_NAME='kmm-final-offline-v110';
 const IDB_STORE='attempts';
-const STATIC_CACHE='kmm-chung-ket-release-v1-1-0';
+const STATIC_CACHE='kmm-chung-ket-release-v1-1-2';
 const CFG=window.KMM_CONFIG||{};
 let bank=null,contestant=null,session=null,mode=null,cardOrder=[],soundOn=true,music=null,isDev=false,leaderboardReturnTo='loginScreen',serverProfile=null,currentCode='',submitInFlight=false,answerSending=false,idbDbPromise=null,idbSaveChain=Promise.resolve(),offlineReady=false,offlineLogin=false,voiceFiles=['./assets/audio/voice/voice_lv3_correct.ogg','./assets/audio/voice/voice_lv4_correct.ogg','./assets/audio/voice/voice_lv5_correct.ogg'];
 let state='intro',last=0,elapsed=0,scroll=0,runT=0,phase='idle',phaseT=0,enemy=null,player={x:24,air:false,jumpY:0,startX:24,targetX:790,homeX:24},current=null,lastPersistAt=0,visibleScreen='loginScreen';
@@ -23,6 +23,25 @@ function drawPlayer(){let key=player.air?'playerJump':['playerRun0','playerRun1'
 function drawEnemy(){if(!enemy)return;const suffix=['defeatHold','fall','bounce','fade','dead'].includes(enemy.mode)?'dead':(Math.floor(runT*5)%2?'b':'a');const im=imgs[enemy.type+suffix];if(!im?.complete||!im.naturalWidth)return;const y=enemy.air?enemy.y:GROUND-ENEMY_H;actx.save();actx.globalAlpha=enemy.alpha??1;actx.drawImage(im,enemy.x,y,ENEMY_W,ENEMY_H);actx.restore();}
 function renderScene(){ctx.clearRect(0,0,W,H);drawBg();actx.clearRect(0,0,W,H);drawEnemy();if(visibleScreen==='gameScreen')drawPlayer();}
 function fmtTime(ms){const n=Math.max(0,Math.floor(ms/1000)),m=Math.floor(n/60),s=n%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
+function isPhoneLayout(){return document.documentElement.classList.contains('kmm-phone');}
+function placeSoundButton(){
+ const button=$('soundBtn'),stage=$('stage'),home=$('soundBtnHome');
+ if(!button||!stage||!home)return;
+ if(isPhoneLayout()){
+  if(button.parentElement!==stage)stage.appendChild(button);
+  button.classList.add('phone-sound-btn');
+ }else{
+  if(button.parentElement!==home)home.appendChild(button);
+  button.classList.remove('phone-sound-btn');
+ }
+}
+function updateVisualViewport(){
+ const vv=window.visualViewport;
+ const h=vv&&vv.height>0?vv.height:window.innerHeight;
+ const w=vv&&vv.width>0?vv.width:window.innerWidth;
+ document.documentElement.style.setProperty('--kmm-vh',`${Math.round(h*100)/100}px`);
+ document.documentElement.style.setProperty('--kmm-vw',`${Math.round(w*100)/100}px`);
+}
 function readElapsed(){return session?Number(session.elapsedMs||0):0;}
 function toast(msg){const el=$('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2200);}
 function openLocalDb(){
@@ -285,12 +304,23 @@ function renderServerLeaderboard(rows){
  const body=$("leaderboardBody");
  if(!rows.length){body.innerHTML='<div class="leaderboard-empty">Chưa có thí sinh hoàn thành Vòng chung kết.</div>';return;}
  body.innerHTML='<div class="leaderboard-table-wrap"><table class="leaderboard-table"><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Lớp</th><th>Trường</th><th>Điểm vòng loại</th><th>Thời gian vòng loại</th><th>Điểm vòng chung kết</th><th>Thời gian vòng chung kết</th><th>Điểm chung cuộc</th><th>Thời gian chung cuộc</th></tr></thead><tbody>'+
- rows.map(r=>`<tr><td>${Number(r.rank)||''}</td><td>${escapeHtml(r.fullName||'')}</td><td>${escapeHtml(r.className||'')}</td><td>${escapeHtml(r.school||'')}</td><td>${Number(r.round1Score)||0}</td><td>${fmtSeconds(r.round1DurationSec)}</td><td>${Number(r.finalScore)||0}</td><td>${fmtSeconds(r.finalDurationSec)}</td><td><b>${Number(r.overallScore)||0}</b></td><td><b>${fmtSeconds(r.overallDurationSec)}</b></td></tr>`).join('')+
+ rows.map(r=>{
+  const rank=Number(r.rank)||0;
+  const cupByRank={1:['Cup_KimCuong.png','Cúp kim cương'],2:['Cup_Vang.png','Cúp vàng'],3:['Cup_Bac.png','Cúp bạc'],4:['Cup_Dong.png','Cúp đồng'],5:['Cup_Dong.png','Cúp đồng']};
+  if(rank>=6&&rank<=20)cupByRank[rank]=['Cup_Sat.png','Cúp sắt'];
+  const cup=cupByRank[rank];
+  const rankCell=`<span class="rank-cell"><span class="rank-number">${rank||''}</span>${cup?`<img class="rank-cup" src="./assets/sprites/${cup[0]}" alt="${cup[1]}" width="18" height="18" loading="eager" decoding="async">`:''}</span>`;
+  return `<tr><td class="rank-column">${rankCell}</td><td>${escapeHtml(r.fullName||'')}</td><td>${escapeHtml(r.className||'')}</td><td>${escapeHtml(r.school||'')}</td><td>${Number(r.round1Score)||0}</td><td>${fmtSeconds(r.round1DurationSec)}</td><td>${Number(r.finalScore)||0}</td><td>${fmtSeconds(r.finalDurationSec)}</td><td><b>${Number(r.overallScore)||0}</b></td><td><b>${fmtSeconds(r.overallDurationSec)}</b></td></tr>`;
+ }).join('')+
  '</tbody></table></div><p class="leaderboard-empty">Bảng chỉ hiển thị kết quả thi chính thức đã hoàn thành. Xếp hạng theo điểm chung cuộc giảm dần; nếu bằng điểm, ưu tiên thời gian chung cuộc ngắn hơn.</p>';
 }
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function closeLeaderboard(){showOnly(leaderboardReturnTo||'loginScreen');if(state!=='playing')requestAnimationFrame(previewLoop);}
 function bind(){
+ placeSoundButton();updateVisualViewport();
+ window.addEventListener('resize',updateVisualViewport,{passive:true});
+ window.addEventListener('orientationchange',()=>setTimeout(updateVisualViewport,80),{passive:true});
+ if(window.visualViewport){window.visualViewport.addEventListener('resize',updateVisualViewport,{passive:true});}
  $('loginBtn').addEventListener('click',login);$('contestCode').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
  $('officialBtn').addEventListener('click',()=>start('official'));$('trialBtn').addEventListener('click',()=>start('trial'));$('logoutBtn').addEventListener('click',logout);
  $('clearSelectionBtn').addEventListener('click',clearSelection);$('confirmBtn').addEventListener('click',confirmAnswer);
@@ -302,7 +332,7 @@ function bind(){
  window.addEventListener('online',()=>{if(session?.status==='pending')submitPending();});
 }
 const OFFLINE_ASSETS = [
- './','./index.html','./styles.css','./config.js','./app.js','./data/questions.json','./manifest.webmanifest',
+ './','./index.html','./styles.css','./config.js','./app.js','./data/questions.json','./manifest.webmanifest','./assets/pwa/icon-192.png','./assets/pwa/icon-512.png','./assets/pwa/apple-touch-icon.png',
  './assets/sprites/A01a.png','./assets/sprites/A01b.png','./assets/sprites/A01dead.png','./assets/sprites/A02a.png','./assets/sprites/A02b.png','./assets/sprites/A02dead.png','./assets/sprites/A03a.png','./assets/sprites/A03b.png','./assets/sprites/A03dead.png',
  './assets/sprites/Cup_Bac.png','./assets/sprites/Cup_Contact_Sheet.png','./assets/sprites/Cup_Dong.png','./assets/sprites/Cup_KimCuong.png','./assets/sprites/Cup_Sat.png','./assets/sprites/Cup_Vang.png',
  './assets/sprites/G01a.png','./assets/sprites/G01b.png','./assets/sprites/G01dead.png','./assets/sprites/G02a.png','./assets/sprites/G02b.png','./assets/sprites/G02dead.png','./assets/sprites/G03a.png','./assets/sprites/G03b.png','./assets/sprites/G03dead.png',

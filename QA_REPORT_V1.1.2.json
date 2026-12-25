@@ -1,0 +1,527 @@
+[
+  {
+    "profile": "Android Chrome phone",
+    "result": "PASS",
+    "details": {
+      "phone": true,
+      "tablet": false,
+      "brand": "none",
+      "help": "none",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 667,
+        "h": 320,
+        "bottom": 320
+      },
+      "hud": {
+        "x": 7,
+        "y": 3,
+        "w": 653,
+        "h": 22,
+        "bottom": 25
+      },
+      "soundParent": "stage",
+      "questionsTested": 10,
+      "failedQuestionLayout": [],
+      "sampleQuestion1": {
+        "panel": {
+          "x": 6,
+          "y": 27,
+          "w": 655,
+          "h": 265,
+          "bottom": 292
+        },
+        "client": 261,
+        "scroll": 261,
+        "controls": {
+          "x": 12,
+          "y": 259,
+          "w": 643,
+          "h": 28,
+          "bottom": 287
+        },
+        "clear": {
+          "x": 12,
+          "y": 261,
+          "w": 108,
+          "h": 26,
+          "bottom": 287
+        },
+        "confirm": {
+          "x": 543,
+          "y": 261,
+          "w": 112,
+          "h": 26,
+          "bottom": 287
+        },
+        "controlsWithinPanel": true,
+        "controlsWithinStage": true,
+        "controlsBelowHud": true,
+        "sound": {
+          "x": 286,
+          "y": 295,
+          "w": 94,
+          "h": 24,
+          "bottom": 319
+        },
+        "panelAboveSound": true,
+        "cards": 5,
+        "slots": 5,
+        "actionsInside": true,
+        "slotRowInside": true
+      }
+    }
+  },
+  {
+    "profile": "Android desktop-site phone",
+    "result": "PASS",
+    "details": {
+      "phone": true,
+      "tablet": false,
+      "brand": "none",
+      "help": "none",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 667,
+        "h": 320,
+        "bottom": 320
+      },
+      "hud": {
+        "x": 7,
+        "y": 3,
+        "w": 653,
+        "h": 22,
+        "bottom": 25
+      },
+      "soundParent": "stage",
+      "questionsTested": 10,
+      "failedQuestionLayout": [],
+      "sampleQuestion1": {
+        "panel": {
+          "x": 6,
+          "y": 27,
+          "w": 655,
+          "h": 265,
+          "bottom": 292
+        },
+        "client": 261,
+        "scroll": 261,
+        "controls": {
+          "x": 12,
+          "y": 259,
+          "w": 643,
+          "h": 28,
+          "bottom": 287
+        },
+        "clear": {
+          "x": 12,
+          "y": 261,
+          "w": 108,
+          "h": 26,
+          "bottom": 287
+        },
+        "confirm": {
+          "x": 543,
+          "y": 261,
+          "w": 112,
+          "h": 26,
+          "bottom": 287
+        },
+        "controlsWithinPanel": true,
+        "controlsWithinStage": true,
+        "controlsBelowHud": true,
+        "sound": {
+          "x": 286,
+          "y": 295,
+          "w": 94,
+          "h": 24,
+          "bottom": 319
+        },
+        "panelAboveSound": true,
+        "cards": 5,
+        "slots": 5,
+        "actionsInside": true,
+        "slotRowInside": true
+      }
+    }
+  },
+  {
+    "profile": "Android CocCoc style UA",
+    "result": "PASS",
+    "details": {
+      "phone": true,
+      "tablet": false,
+      "brand": "none",
+      "help": "none",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 740,
+        "h": 360,
+        "bottom": 360
+      },
+      "hud": {
+        "x": 7,
+        "y": 3,
+        "w": 726,
+        "h": 23.03125,
+        "bottom": 26.03125
+      },
+      "soundParent": "stage",
+      "questionsTested": 10,
+      "failedQuestionLayout": [],
+      "sampleQuestion1": {
+        "panel": {
+          "x": 6,
+          "y": 27,
+          "w": 728,
+          "h": 305,
+          "bottom": 332
+        },
+        "client": 301,
+        "scroll": 301,
+        "controls": {
+          "x": 12,
+          "y": 299,
+          "w": 716,
+          "h": 28,
+          "bottom": 327
+        },
+        "clear": {
+          "x": 12,
+          "y": 300,
+          "w": 108,
+          "h": 26,
+          "bottom": 326
+        },
+        "confirm": {
+          "x": 616,
+          "y": 300,
+          "w": 112,
+          "h": 26,
+          "bottom": 326
+        },
+        "controlsWithinPanel": true,
+        "controlsWithinStage": true,
+        "controlsBelowHud": true,
+        "sound": {
+          "x": 323,
+          "y": 335,
+          "w": 94,
+          "h": 24,
+          "bottom": 359
+        },
+        "panelAboveSound": true,
+        "cards": 5,
+        "slots": 5,
+        "actionsInside": true,
+        "slotRowInside": true
+      }
+    }
+  },
+  {
+    "profile": "Android small phone",
+    "result": "PASS",
+    "details": {
+      "phone": true,
+      "tablet": false,
+      "brand": "none",
+      "help": "none",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 568,
+        "h": 320,
+        "bottom": 320
+      },
+      "hud": {
+        "x": 7,
+        "y": 3,
+        "w": 554,
+        "h": 22,
+        "bottom": 25
+      },
+      "soundParent": "stage",
+      "questionsTested": 10,
+      "failedQuestionLayout": [],
+      "sampleQuestion1": {
+        "panel": {
+          "x": 6,
+          "y": 27,
+          "w": 556,
+          "h": 265,
+          "bottom": 292
+        },
+        "client": 261,
+        "scroll": 261,
+        "controls": {
+          "x": 12,
+          "y": 259,
+          "w": 544,
+          "h": 28,
+          "bottom": 287
+        },
+        "clear": {
+          "x": 12,
+          "y": 261,
+          "w": 108,
+          "h": 26,
+          "bottom": 287
+        },
+        "confirm": {
+          "x": 444,
+          "y": 261,
+          "w": 112,
+          "h": 26,
+          "bottom": 287
+        },
+        "controlsWithinPanel": true,
+        "controlsWithinStage": true,
+        "controlsBelowHud": true,
+        "sound": {
+          "x": 237,
+          "y": 295,
+          "w": 94,
+          "h": 24,
+          "bottom": 319
+        },
+        "panelAboveSound": true,
+        "cards": 5,
+        "slots": 5,
+        "actionsInside": true,
+        "slotRowInside": true
+      }
+    }
+  },
+  {
+    "profile": "iPhone Chrome iOS",
+    "result": "PASS",
+    "details": {
+      "phone": true,
+      "tablet": false,
+      "brand": "none",
+      "help": "none",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 844,
+        "h": 390,
+        "bottom": 390
+      },
+      "hud": {
+        "x": 7,
+        "y": 3,
+        "w": 830,
+        "h": 24.953125,
+        "bottom": 27.953125
+      },
+      "soundParent": "stage",
+      "questionsTested": 10,
+      "failedQuestionLayout": [],
+      "sampleQuestion1": {
+        "panel": {
+          "x": 6,
+          "y": 32,
+          "w": 832,
+          "h": 324,
+          "bottom": 356
+        },
+        "client": 320,
+        "scroll": 320,
+        "controls": {
+          "x": 16,
+          "y": 326,
+          "w": 811,
+          "h": 23,
+          "bottom": 349
+        },
+        "clear": {
+          "x": 16,
+          "y": 327,
+          "w": 69,
+          "h": 22,
+          "bottom": 349
+        },
+        "confirm": {
+          "x": 716,
+          "y": 327,
+          "w": 112,
+          "h": 22,
+          "bottom": 349
+        },
+        "controlsWithinPanel": true,
+        "controlsWithinStage": true,
+        "controlsBelowHud": true,
+        "sound": {
+          "x": 373,
+          "y": 358,
+          "w": 98,
+          "h": 27,
+          "bottom": 385
+        },
+        "panelAboveSound": true,
+        "cards": 5,
+        "slots": 5,
+        "actionsInside": true,
+        "slotRowInside": true
+      }
+    }
+  },
+  {
+    "profile": "iPhone landscape Safari",
+    "result": "PASS",
+    "details": {
+      "phone": true,
+      "tablet": false,
+      "brand": "none",
+      "help": "none",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 844,
+        "h": 390,
+        "bottom": 390
+      },
+      "hud": {
+        "x": 7,
+        "y": 3,
+        "w": 830,
+        "h": 24.953125,
+        "bottom": 27.953125
+      },
+      "soundParent": "stage",
+      "questionsTested": 10,
+      "failedQuestionLayout": [],
+      "sampleQuestion1": {
+        "panel": {
+          "x": 6,
+          "y": 32,
+          "w": 832,
+          "h": 324,
+          "bottom": 356
+        },
+        "client": 320,
+        "scroll": 320,
+        "controls": {
+          "x": 16,
+          "y": 326,
+          "w": 811,
+          "h": 23,
+          "bottom": 349
+        },
+        "clear": {
+          "x": 16,
+          "y": 327,
+          "w": 69,
+          "h": 22,
+          "bottom": 349
+        },
+        "confirm": {
+          "x": 716,
+          "y": 327,
+          "w": 112,
+          "h": 22,
+          "bottom": 349
+        },
+        "controlsWithinPanel": true,
+        "controlsWithinStage": true,
+        "controlsBelowHud": true,
+        "sound": {
+          "x": 373,
+          "y": 358,
+          "w": 98,
+          "h": 27,
+          "bottom": 385
+        },
+        "panelAboveSound": true,
+        "cards": 5,
+        "slots": 5,
+        "actionsInside": true,
+        "slotRowInside": true
+      }
+    }
+  },
+  {
+    "profile": "iPadOS desktop Safari",
+    "result": "PASS",
+    "details": {
+      "phone": false,
+      "tablet": true,
+      "brand": "flex",
+      "help": "flex",
+      "stage": {
+        "x": 0,
+        "y": 53.5,
+        "w": 1024,
+        "h": 676.5,
+        "bottom": 730
+      },
+      "hud": {
+        "x": 24.4375,
+        "y": 58.515625,
+        "w": 975.125,
+        "h": 26.890625,
+        "bottom": 85.40625
+      },
+      "soundParent": "soundBtnHome"
+    }
+  },
+  {
+    "profile": "Desktop Chrome",
+    "result": "PASS",
+    "details": {
+      "phone": false,
+      "tablet": false,
+      "brand": "flex",
+      "help": "flex",
+      "stage": {
+        "x": 0,
+        "y": 62.25,
+        "w": 1366,
+        "h": 667.75,
+        "bottom": 730
+      },
+      "hud": {
+        "x": 32.90625,
+        "y": 68.21875,
+        "w": 1300.1875,
+        "h": 26.46875,
+        "bottom": 94.6875
+      },
+      "soundParent": "soundBtnHome"
+    }
+  },
+  {
+    "leaderboardRankTrophies": "PASS",
+    "ranksTested": 20,
+    "assetMapping": {
+      "1": "Cup_KimCuong.png",
+      "2": "Cup_Vang.png",
+      "3": "Cup_Bac.png",
+      "4": "Cup_Dong.png",
+      "5": "Cup_Dong.png",
+      "6": "Cup_Sat.png",
+      "7": "Cup_Sat.png",
+      "8": "Cup_Sat.png",
+      "9": "Cup_Sat.png",
+      "10": "Cup_Sat.png",
+      "11": "Cup_Sat.png",
+      "12": "Cup_Sat.png",
+      "13": "Cup_Sat.png",
+      "14": "Cup_Sat.png",
+      "15": "Cup_Sat.png",
+      "16": "Cup_Sat.png",
+      "17": "Cup_Sat.png",
+      "18": "Cup_Sat.png",
+      "19": "Cup_Sat.png",
+      "20": "Cup_Sat.png"
+    }
+  },
+  {
+    "archive": "PASS",
+    "files": 72,
+    "backendFilesExcluded": true
+  }
+]

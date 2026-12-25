@@ -613,3 +613,197 @@ body{display:flex;align-items:center;justify-content:center;padding:0}
   .question-panel > .question-controls button {min-height: 19px !important; height: 19px !important; font-size: 6px !important;}
   .question-panel .sequence-slot {min-height: 13px !important; height: 13px !important;}
 }
+
+
+/* =====================================================================
+   V1.1.2 – UNIVERSAL PHONE SHELL
+   Activated by real-device classification in index.html, not by width alone.
+   PC and iPad retain all existing styles; phones get a full-bleed stage.
+   ===================================================================== */
+:root{--kmm-vh:100vh;--kmm-vw:100vw}
+@supports(height:100dvh){:root{--kmm-vh:100dvh}}
+.kmm-phone html,.kmm-phone body{width:100%;height:100%;min-height:0;overflow:hidden}
+.kmm-phone body{padding:0!important;margin:0!important;display:block!important;overscroll-behavior:none}
+.kmm-phone .app{
+  width:var(--kmm-vw,100vw)!important;max-width:none!important;
+  height:var(--kmm-vh,100dvh)!important;min-height:0!important;
+  display:flex!important;flex-direction:column!important;gap:0!important;
+  padding:0!important;margin:0!important;overflow:hidden!important;
+}
+.kmm-phone .brandbar,.kmm-phone .helpbar{display:none!important}
+.kmm-phone .stage{
+  position:relative!important;flex:1 1 auto!important;min-width:0!important;min-height:0!important;
+  width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+  aspect-ratio:auto!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  overflow:hidden!important;isolation:isolate;
+}
+.kmm-phone .stage canvas#game,.kmm-phone .stage canvas#actors{
+  position:absolute!important;inset:0!important;display:block!important;
+  width:100%!important;height:100%!important;aspect-ratio:auto!important;
+  object-fit:cover!important;object-position:center center!important;
+}
+.kmm-phone .hud{
+  top:calc(env(safe-area-inset-top,0px) + 3px)!important;
+  left:calc(env(safe-area-inset-left,0px) + 7px)!important;
+  right:calc(env(safe-area-inset-right,0px) + 7px)!important;
+  height:clamp(22px,6.4vh,31px)!important;gap:4px!important;
+  align-items:flex-start!important;z-index:12!important;
+}
+.kmm-phone .hud-chip{
+  min-width:0!important;min-height:clamp(20px,5.8vh,28px)!important;height:auto!important;
+  padding:3px clamp(4px,1vw,8px)!important;border:1px solid #7898b8!important;
+  border-radius:6px!important;font-size:clamp(7px,1.15vw,10px)!important;
+  line-height:1.05!important;gap:3px!important;box-shadow:0 2px 0 #0004!important;
+}
+.kmm-phone .hud-score{position:static!important;transform:none!important;margin-inline:auto!important;}
+.kmm-phone .question-panel{
+  left:50%!important;right:auto!important;transform:translateX(-50%)!important;
+  top:calc(env(safe-area-inset-top,0px) + clamp(30px,8.2vh,40px))!important;
+  bottom:calc(env(safe-area-inset-bottom,0px) + 34px)!important;
+  width:calc(100% - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px) - 12px)!important;
+  max-width:none!important;height:auto!important;max-height:none!important;min-height:0!important;
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+  grid-template-rows:
+    minmax(11px,auto)
+    minmax(15px,auto)
+    minmax(9px,auto)
+    minmax(27px,.82fr)
+    minmax(10px,auto)
+    minmax(10px,auto)
+    minmax(72px,2.15fr)
+    minmax(31px,.82fr)
+    minmax(23px,auto)!important;
+  align-content:stretch!important;gap:2px!important;
+  padding:5px clamp(5px,1vw,9px)!important;
+  border:2px solid #315b84!important;border-radius:8px!important;
+  overflow:hidden!important;overscroll-behavior:none!important;scrollbar-width:none!important;
+  box-shadow:0 4px 0 #17314d!important;
+}
+.kmm-phone .question-panel::-webkit-scrollbar{display:none!important}
+.kmm-phone .question-panel>.panel-topline{min-height:11px!important;gap:4px!important}
+.kmm-phone .topic-label{font-size:clamp(7px,1vw,9px)!important;line-height:1!important;letter-spacing:.025em!important}
+.kmm-phone .no-timer-label{font-size:clamp(6px,.75vw,7.5px)!important;padding:2px 4px!important;line-height:1!important}
+.kmm-phone .question-panel>.question-title{
+  min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;
+  font-size:clamp(11px,1.55vw,15px)!important;line-height:1.05!important;margin:1px 0 0!important;
+}
+.kmm-phone .question-panel>.question-subtitle{
+  min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;
+  font-size:clamp(7px,.92vw,8.5px)!important;line-height:1!important;margin:0!important;
+}
+.kmm-phone .question-panel>.story-box{
+  display:flex!important;flex-direction:column!important;justify-content:center!important;
+  min-height:0!important;padding:2px 5px!important;overflow:hidden!important;border-left-width:3px!important;
+}
+.kmm-phone .story-label{font-size:6.5px!important;line-height:1!important;margin:0 0 1px!important}
+.kmm-phone .question-panel>.story-box p{
+  display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;
+  overflow:hidden!important;font-size:clamp(7px,.96vw,8.5px)!important;line-height:1.08!important;margin:0!important;
+}
+.kmm-phone .question-panel>.instruction-line{font-size:clamp(7px,.9vw,8px)!important;line-height:1!important;margin:1px 0!important}
+.kmm-phone .question-panel>.cards-heading{font-size:clamp(7px,.88vw,8px)!important;line-height:1!important;margin:0!important;gap:3px!important}
+.kmm-phone .question-panel>.cards-heading span{font-size:clamp(6px,.72vw,7px)!important;white-space:nowrap!important}
+.kmm-phone .question-panel>.action-grid{
+  display:grid!important;min-width:0!important;min-height:0!important;height:100%!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-template-rows:repeat(3,minmax(0,1fr))!important;gap:2px!important;
+}
+.kmm-phone .question-panel .action-card{
+  display:flex!important;align-items:center!important;min-width:0!important;min-height:0!important;height:100%!important;
+  padding:2px 3px!important;gap:2px!important;border-width:1px!important;border-radius:5px!important;
+  box-shadow:0 1px 0 #7890a5!important;overflow:hidden!important;
+  touch-action:manipulation!important;-webkit-tap-highlight-color:transparent;
+}
+.kmm-phone .question-panel .action-card:active{filter:brightness(1.08)!important;transform:translateY(1px)!important}
+.kmm-phone .question-panel .action-card.selected{border-width:2px!important;padding:1px 2px!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--rank-color) 35%,transparent)!important;filter:brightness(1.05)!important;transform:none!important}
+.kmm-phone .question-panel .rank-badge{width:13px!important;height:13px!important;right:-1px!important;top:-1px!important;border-radius:0 3px 0 4px!important;font-size:7px!important}
+.kmm-phone .question-panel .action-text{
+  min-width:0!important;padding-right:11px!important;font-size:clamp(6.8px,.98vw,8.5px)!important;
+  line-height:1.06!important;font-weight:750!important;display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;-webkit-line-clamp:4!important;overflow:hidden!important;
+}
+.kmm-phone .question-panel>.sequence-area{
+  display:flex!important;flex-direction:column!important;justify-content:space-between!important;
+  min-width:0!important;min-height:0!important;gap:1px!important;margin:1px 0 0!important;
+  padding:2px!important;overflow:hidden!important;
+}
+.kmm-phone .question-panel .sequence-heading{flex:0 0 auto!important;min-height:8px!important;margin:0!important;font-size:7px!important;line-height:1!important}
+.kmm-phone .question-panel .sequence-heading span{font-size:6px!important}
+.kmm-phone .question-panel .sequence-slots{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;flex:1 1 auto!important;min-height:17px!important;gap:2px!important}
+.kmm-phone .question-panel .sequence-slot{
+  display:flex!important;align-items:center!important;min-width:0!important;width:auto!important;
+  height:100%!important;min-height:17px!important;padding:1px 2px!important;gap:2px!important;
+  border-width:1px!important;border-radius:3px!important;font-size:6px!important;line-height:1!important;overflow:hidden!important;
+}
+.kmm-phone .question-panel .slot-number{width:10px!important;height:10px!important;flex-basis:10px!important;border-radius:2px!important;font-size:6px!important}
+.kmm-phone .question-panel .slot-excerpt{min-width:0!important;font-size:6px!important;line-height:1!important;-webkit-line-clamp:1!important}
+.kmm-phone .question-panel>.question-controls{
+  position:relative!important;z-index:20!important;display:flex!important;visibility:visible!important;opacity:1!important;
+  pointer-events:auto!important;align-items:center!important;justify-content:space-between!important;
+  min-width:0!important;min-height:23px!important;height:23px!important;margin:0!important;padding:1px 0 0!important;
+  gap:5px!important;overflow:visible!important;background:transparent!important;
+}
+.kmm-phone .question-panel>.question-controls button{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  visibility:visible!important;opacity:1!important;pointer-events:auto!important;
+  min-width:0!important;min-height:22px!important;height:22px!important;padding:2px 5px!important;
+  font-size:clamp(6.5px,.78vw,7.5px)!important;line-height:1!important;border-width:1px!important;border-radius:5px!important;
+}
+.kmm-phone .question-panel #confirmBtn{min-width:112px!important}
+.kmm-phone .phone-sound-btn{
+  position:absolute!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  z-index:31!important;left:50%!important;bottom:calc(env(safe-area-inset-bottom,0px) + 5px)!important;
+  transform:translateX(-50%)!important;min-height:27px!important;height:27px!important;
+  padding:3px 10px!important;font-size:clamp(8px,1vw,9px)!important;white-space:nowrap!important;
+  border-radius:7px!important;box-shadow:0 2px 0 #0a2946!important;pointer-events:auto!important;
+}
+.kmm-phone .overlay{padding:calc(env(safe-area-inset-top,0px) + 8px) calc(env(safe-area-inset-right,0px) + 8px) calc(env(safe-area-inset-bottom,0px) + 40px) calc(env(safe-area-inset-left,0px) + 8px)!important}
+.kmm-phone .panel{width:min(620px,96%)!important;max-width:none!important;max-height:94%!important;overflow:auto!important;padding:clamp(9px,1.3vw,15px)!important;border-width:2px!important;border-radius:9px!important}
+.kmm-phone .panel h1{font-size:clamp(16px,2.2vw,22px)!important;margin:4px 0!important}
+.kmm-phone .panel-lead{font-size:clamp(9px,1.15vw,11px)!important;margin:4px auto 7px!important;line-height:1.25!important}
+.kmm-phone .field-label{font-size:9px!important;margin:4px 0 2px!important}
+.kmm-phone .code-input{font-size:16px!important;padding:6px 8px!important}
+.kmm-phone .primary-btn,.kmm-phone .secondary-btn{font-size:clamp(9px,1vw,11px)!important;padding:6px 9px!important}
+.kmm-phone .login-panel #leaderboardLoginBtn{height:32px!important;min-height:32px!important;margin-top:6px!important;font-size:10px!important}
+.kmm-phone .welcome-panel{width:min(650px,96%)!important}
+.kmm-phone .mode-card{min-height:54px!important;padding:5px!important}
+.kmm-phone .ready-question{font-size:11px!important;margin:6px 0 4px!important}
+.kmm-phone .notice{font-size:8px!important;padding:5px 7px!important;margin:5px 0 3px!important}
+.kmm-phone .leaderboard-panel{width:calc(100% - 16px)!important;max-height:94%!important}
+.kmm-phone .leaderboard-body{max-height:calc(var(--kmm-vh,100dvh) - 150px)!important;overflow:auto!important;margin:6px 0!important;padding:5px!important}
+.kmm-phone .leaderboard-table-wrap{max-height:none!important;max-width:100%!important;overflow:auto!important;-webkit-overflow-scrolling:touch!important}
+.kmm-phone .result-panel{width:min(560px,96%)!important}
+.kmm-phone .result-actions{gap:6px!important}
+.kmm-phone .result-actions #resultLeaderboardBtn,.kmm-phone .result-actions #returnBtn{
+  width:clamp(136px,32vw,200px)!important;min-width:0!important;height:34px!important;min-height:34px!important;
+  padding:0 6px!important;font-size:clamp(8px,1vw,10px)!important;
+}
+.kmm-phone #rotatePrompt{display:none}
+.kmm-phone .toast{bottom:calc(env(safe-area-inset-bottom,0px) + 34px)!important;max-width:calc(100% - 20px)!important}
+
+/* Small landscape phones: reduce only the minimum rows; keep the two action buttons visible. */
+@media (orientation:landscape) and (max-height:360px){
+  .kmm-phone .question-panel{
+    top:calc(env(safe-area-inset-top,0px) + 27px)!important;
+    bottom:calc(env(safe-area-inset-bottom,0px) + 28px)!important;
+    padding:3px 4px!important;gap:1px!important;
+    grid-template-rows:10px 13px 8px minmax(23px,.72fr) 9px 9px minmax(62px,2fr) minmax(27px,.75fr) 28px!important;
+  }
+  .kmm-phone .question-panel .action-text{font-size:6.5px!important;line-height:1.02!important;-webkit-line-clamp:4!important}
+  .kmm-phone .question-panel>.question-controls{min-height:28px!important;height:28px!important}
+  .kmm-phone .question-panel>.question-controls button{min-height:26px!important;height:26px!important;font-size:7.5px!important;padding:3px 7px!important}
+  .kmm-phone .question-panel #clearSelectionBtn{min-width:108px!important}
+  .kmm-phone .question-panel #confirmBtn{min-width:112px!important}
+  .kmm-phone .question-panel .sequence-slot{min-height:15px!important}
+  .kmm-phone .phone-sound-btn{height:24px!important;min-height:24px!important;bottom:calc(env(safe-area-inset-bottom,0px) + 1px)!important}
+}
+@media (orientation:portrait){
+  .kmm-phone #rotatePrompt{display:flex!important;position:fixed!important;inset:0!important;z-index:1000!important;background:#08182b!important}
+  .kmm-phone .app{display:none!important}
+}
+
+/* Leaderboard rank label + matching pixel trophy sprite. */
+.rank-column{width:66px;text-align:center!important}
+.rank-cell{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:42px;white-space:nowrap}
+.rank-number{font-weight:1000;line-height:1;font-variant-numeric:tabular-nums}
+.rank-cup{display:inline-block;width:1.25em;height:1.25em;max-width:21px;max-height:21px;object-fit:contain;image-rendering:pixelated;vertical-align:middle;flex:0 0 auto}
