@@ -1,10 +1,10 @@
 # KHÔNG MỘT MÌNH – ĐI TÌM ĐẠI SỨ SỐ HỌC ĐƯỜNG – VÒNG CHUNG KẾT
 
-**Frontend API-connected: V1.0.4**
+**Frontend API-connected: V1.0.5**
 
 Bản này giữ nguyên gameplay và tài nguyên V1.0.2, giữ kết nối API qua Cloudflare Worker, đồng thời tinh chỉnh màn hình nhập mã và bảng xếp hạng theo yêu cầu.
 
-## Thay đổi V1.0.4
+## Thay đổi V1.0.5
 - Ẩn sprite nhân vật chính trên riêng màn hình nhập mã; nhân vật vẫn xuất hiện ở màn hình chào mừng và gameplay.
 - Nút “XEM BẢNG XẾP HẠNG” trên màn hình nhập mã có kích thước ngang nút “XÁC NHẬN MÃ DỰ THI”.
 - Bảng xếp hạng có 10 cột theo đúng thứ tự: Hạng, Họ và tên, Lớp, Trường, Điểm vòng loại, Thời gian vòng loại, Điểm vòng chung kết, Thời gian vòng chung kết, Điểm chung cuộc, Thời gian chung cuộc.

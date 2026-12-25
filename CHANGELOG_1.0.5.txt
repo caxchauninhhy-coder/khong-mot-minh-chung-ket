@@ -1,0 +1,9 @@
+KMM – KHÔNG MỘT MÌNH – VÒNG CHUNG KẾT
+PHIÊN BẢN 1.0.5
+
+1. Sửa lỗi nghiêm trọng: bổ sung beginSession() bị thiếu trong V1.0.4. Sau khi API startAttempt tạo/khôi phục lượt thi thành công, giao diện chuyển sang gameScreen, khởi tạo vòng lặp gameplay và nạp tình huống đầu tiên.
+2. Ẩn sprite nhân vật chính trên màn hình chào mừng, bảng xếp hạng và màn hình thông báo điểm tổng. Nhân vật vẫn được hiển thị trong gameplay.
+3. Tăng phiên bản Service Worker cache để trình duyệt tải bộ mã mới sau khi triển khai.
+4. Không thay đổi endpoint Cloudflare, Apps Script, khoá API, cấu trúc Google Sheets, ngân hàng câu hỏi hoặc dữ liệu thí sinh.
+
+LƯU Ý KIỂM THỬ: V1.0.5 đã được kiểm tra cú pháp JavaScript và kiểm tra tĩnh. Cần kiểm thử thực tế startAttempt/thi thử bằng tài khoản DEV trên GitHub Pages trước khi cho thí sinh sử dụng.
