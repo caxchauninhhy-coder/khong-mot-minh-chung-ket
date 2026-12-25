@@ -1,0 +1,16 @@
+KMM VONG CHUNG KET – FRONTEND RELEASE 1.0.1
+
+- Giu bo khung va he chu Segoe UI/Arial/Tahoma theo Vong 1; san choi canvas full viewport, co HUD va helpbar o vi tri tuong ung.
+- Giu sprite nhan vat/NPC va chuoi vat ly: NPC tiep can, nhan vat nhay theo quy dao, tiep xuc, giu diem tiep xuc, NPC bi dap/bat bay, ROI va nhan vat tro ve vi tri ban dau.
+- Chi neo vi tri dung cua nhan vat chinh o sat ben trai khung tinh huong va NPC o sat ben phai; toa do duoc tinh tu kich thuoc khung tren PC/di dong.
+- Toc do NPC tiep can va cac thong so quy dao, trong luc dap, trong luc bat bay, trong luc roi va tro ve duoc giu theo bo vat ly Vong 1.
+- Giu am thanh vat ly npc_collision.ogg va player_squash.ogg, nhac nen Vong 1; ngau nhien phat mot trong ba file thuyet minh LV3/LV4/LV5 sau khi cham NPC.
+- Giu hieu ung noi khoi/sang khi hover, click va cham cam ung tren cac cum hanh dong, cac nut dieu khien.
+- Nut am thanh va tam dung nam o helpbar duoi san choi theo bo cuc Vong 1.
+- Hien thi nhan PHIEN BAN 1.0.1; khong hien dong ma DEV tren giao dien.
+- Khong co nut/nghe tinh huong; khung tinh huong an thanh cuon noi bo.
+- Thi thu khong hien diem cong don; thi chinh thuc hien diem cong don. Tai khoan DEV khong gioi han so luot trong ban frontend local.
+- Them nut xem bang xep hang tren man hinh dang nhap va man hinh ket qua.
+- Service Worker chi xoa cache cu thuoc tien to cua Vong chung ket; khong xoa cache Vong 1 tren cung origin.
+
+Luu y quan trong: day la frontend release de kiem thu va tich hop; chua ket noi backend. Scoring matrix va ma DEV trong frontend cong khai co the duoc doc tu ma nguon. Khong to chuc thi/trao giai truoc khi chuyen xac thuc va cham diem sang backend rieng.

@@ -1,0 +1,847 @@
+{
+  "title": [
+    "KHÔNG MỘT MÌNH",
+    "ĐI TÌM ĐẠI SỨ SỐ HỌC ĐƯỜNG",
+    "VÒNG CHUNG KẾT"
+  ],
+  "version": "1.0.1",
+  "scoring": {
+    "completion": 10,
+    "perPriorityPair": 10,
+    "priorityPairsPerQuestion": 9,
+    "questions": 10,
+    "maxTotal": 1000
+  },
+  "questions": [
+    {
+      "id": 1,
+      "title": "VẬT PHẨM MIỄN PHÍ – CÁI GIÁ LÀ BÍ MẬT",
+      "subtitle": "Dụ dỗ trực tuyến, danh tính và yêu cầu giữ bí mật",
+      "story": "CÂU CHUYỆN\nTrong trò chơi trực tuyến, một người em mới quen thường tặng vật phẩm và khen em chơi rất giỏi. Sau vài ngày, người đó đề nghị chuyển sang ứng dụng nhắn tin riêng, dặn em đừng kể với ai, hỏi tên trường và thời gian em tan học. Người đó còn nói sẽ tặng món quà lớn hơn nếu em gửi ảnh và trả lời ngay.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Báo cáo tài khoản hoặc nội dung đáng ngờ trên nền tảng; nhờ người lớn hỗ trợ nếu chưa biết cách thực hiện."
+        },
+        {
+          "id": "T2",
+          "text": "Dừng cuộc trò chuyện riêng, không tiếp tục trả lời hoặc làm theo lời thúc giục; không đồng ý gặp người đó."
+        },
+        {
+          "id": "T3",
+          "text": "Cùng người lớn ghi lại tên tài khoản, đường dẫn, thời điểm và tin nhắn liên quan; không mở tệp hoặc đường dẫn lạ để tìm thêm thông tin."
+        },
+        {
+          "id": "T4",
+          "text": "Không gửi ảnh, tên trường, lịch tan học, địa chỉ, mật khẩu hoặc mã xác nhận; không cung cấp thêm thông tin riêng tư."
+        },
+        {
+          "id": "T5",
+          "text": "Nói với cha mẹ, thầy cô hoặc người lớn đáng tin cậy để được hỗ trợ ngay, kể cả khi em chưa gửi thông tin nào."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T5"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T1"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T4",
+          "T5"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T4",
+          "T3"
+        ],
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T4",
+          "T1"
+        ],
+        [
+          "T5",
+          "T3"
+        ],
+        [
+          "T5",
+          "T1"
+        ],
+        [
+          "T3",
+          "T1"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 2,
+      "title": "ĐÃ GỬI THÔNG TIN – CÓ PHẢI TIẾP TỤC?",
+      "subtitle": "Quyền dừng lại, không tự trách và bảo vệ tài khoản",
+      "story": "CÂU CHUYỆN\nMột người quen qua mạng đã nhiều lần trò chuyện thân thiện và hỏi về cuộc sống của em. Vì tin tưởng, em đã gửi ảnh và cho biết tên trường. Nay người đó yêu cầu gửi thêm ảnh, xin mật khẩu để “giữ hộ tài khoản”, rồi nhắn: “Em đã đồng ý trước đây thì phải tiếp tục, nếu không anh sẽ kể mọi chuyện”.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Chia sẻ sự việc với cha mẹ, thầy cô hoặc người lớn đáng tin cậy; nói rõ rằng em đã gửi một số thông tin và đang bị gây sức ép."
+        },
+        {
+          "id": "T2",
+          "text": "Không gửi thêm ảnh, tiền, mật khẩu hoặc mã xác nhận; không làm theo yêu cầu khiến em lo sợ."
+        },
+        {
+          "id": "T3",
+          "text": "Cùng người lớn kiểm tra tài khoản có nguy cơ bị lộ, đổi mật khẩu nếu cần và siết lại quyền riêng tư."
+        },
+        {
+          "id": "T4",
+          "text": "Nói rõ em không muốn tiếp tục và dừng liên lạc; việc từng đồng ý trước đó không buộc em phải tiếp tục."
+        },
+        {
+          "id": "T5",
+          "text": "Cùng người lớn lưu thông tin liên quan, báo cáo tài khoản và chặn liên hệ sau khi đã giữ những thông tin cần thiết."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T4",
+          "T2"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T5"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T4",
+          "T1"
+        ],
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T4",
+          "T3"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T4",
+          "T5"
+        ],
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T1",
+          "T3"
+        ],
+        [
+          "T1",
+          "T5"
+        ],
+        [
+          "T3",
+          "T5"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 3,
+      "title": "LỜI ĐE DỌA VÀ CUỘC HẸN SAU GIỜ HỌC",
+      "subtitle": "Đe dọa, ép buộc, nguy cơ gặp mặt và hỗ trợ khẩn cấp",
+      "story": "CÂU CHUYỆN\nMột tài khoản nói đang giữ ảnh riêng tư của em và sẽ gửi cho các bạn trong lớp nếu em không chuyển tiền. Người đó còn biết cổng trường em thường đi về và yêu cầu em gặp ở một nơi vắng sau giờ học. Tin nhắn liên tục xuất hiện, khiến em rất sợ.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Khi đã ở nơi an toàn, cùng người lớn giữ lại thông tin tài khoản, đường dẫn, thời điểm và tin nhắn đe dọa; không tự xem lại hoặc phát tán ảnh."
+        },
+        {
+          "id": "T2",
+          "text": "Không đi đến điểm hẹn, không ở một mình; di chuyển đến nơi an toàn và ở cạnh người lớn đáng tin cậy."
+        },
+        {
+          "id": "T3",
+          "text": "Cùng người lớn báo cáo tài khoản, tìm hỗ trợ bảo vệ trẻ em; có thể liên hệ Tổng đài 111 để được tư vấn, hướng dẫn."
+        },
+        {
+          "id": "T4",
+          "text": "Báo ngay cho cha mẹ, thầy cô hoặc người lớn có trách nhiệm về lời đe dọa và việc người đó biết đường em thường đi."
+        },
+        {
+          "id": "T5",
+          "text": "Không chuyển tiền, không gửi thêm ảnh, không thương lượng hoặc đáp trả; không làm theo bất kỳ yêu cầu gặp mặt nào."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T4"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "T3"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T5",
+          "T4"
+        ],
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T5",
+          "T1"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T5",
+          "T3"
+        ],
+        [
+          "T4",
+          "T1"
+        ],
+        [
+          "T4",
+          "T3"
+        ],
+        [
+          "T1",
+          "T3"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 4,
+      "title": "ẢNH CHẾ ĐANG LAN TRONG BA NHÓM CHAT",
+      "subtitle": "Bắt nạt trực tuyến, người chứng kiến và ngăn lan truyền",
+      "story": "CÂU CHUYỆN\nTrong nhóm chat lớp, một bạn đăng ảnh chế về một học sinh khác. Ảnh đã được chuyển sang hai nhóm khác; nhiều người bình luận và tag tên bạn bị nhắm đến. Bạn ấy đột ngột im lặng, rời nhóm và nhắn riêng rằng không muốn ngày mai đến lớp. Em đang ở trong nhóm chat và thấy sự việc vẫn tiếp diễn.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Giữ lại thông tin về bài đăng gốc, tài khoản và thời điểm cùng người lớn; không phát tán ảnh chụp màn hình sang nhóm khác."
+        },
+        {
+          "id": "T2",
+          "text": "Không thả biểu tượng cười, bình luận hùa theo, tag thêm người hoặc chuyển tiếp ảnh; không giúp nội dung lan xa hơn."
+        },
+        {
+          "id": "T3",
+          "text": "Báo với giáo viên hoặc người lớn có trách nhiệm vì nội dung đã lan sang nhiều nhóm và bạn đang có dấu hiệu bị ảnh hưởng."
+        },
+        {
+          "id": "T4",
+          "text": "Nhắn riêng để hỏi thăm, lắng nghe và động viên bạn; không trách móc, ép bạn kể hoặc yêu cầu bạn tự đối đầu."
+        },
+        {
+          "id": "T5",
+          "text": "Cùng người lớn báo cáo bài đăng, đề nghị gỡ nội dung và phối hợp với nhà trường để ngăn việc tiếp tục chế giễu."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "T5"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T4",
+          "T3"
+        ],
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T4",
+          "T1"
+        ],
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T4",
+          "T5"
+        ],
+        [
+          "T3",
+          "T1"
+        ],
+        [
+          "T3",
+          "T5"
+        ],
+        [
+          "T1",
+          "T5"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 5,
+      "title": "ĐOẠN VIDEO CHƯA ĐƯỢC ĐỒNG Ý",
+      "subtitle": "Quyền riêng tư, sự đồng ý và trách nhiệm trước khi đăng",
+      "story": "CÂU CHUYỆN\nMột bạn gửi vào nhóm lớp đoạn video ghi lại khoảnh khắc riêng tư khiến một học sinh khác rất xấu hổ. Video còn nhìn thấy bảng tên lớp và vị trí của trường. Bạn gửi video giục em đăng ngay vì “mọi người đã xem rồi, đăng thêm cũng không sao”. Em chưa biết người trong video có đồng ý hay không.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Không đăng video khi chưa rõ quyền riêng tư và sự đồng ý; không vì người khác đã đăng mà tiếp tục chia sẻ."
+        },
+        {
+          "id": "T2",
+          "text": "Dừng thao tác đăng, không tải về, không chuyển tiếp hoặc tạo thêm bản sao của video."
+        },
+        {
+          "id": "T3",
+          "text": "Kiểm tra xem video có làm lộ tên, lớp, vị trí hoặc khoảnh khắc riêng tư khiến người xuất hiện bị xấu hổ, tổn thương không."
+        },
+        {
+          "id": "T4",
+          "text": "Trao đổi riêng, tôn trọng với người xuất hiện trong video; không gây sức ép để bạn đồng ý. Nếu không có sự đồng ý rõ ràng, không chia sẻ."
+        },
+        {
+          "id": "T5",
+          "text": "Khi đã xác định chưa có sự đồng ý rõ ràng hoặc video có thể làm bạn tổn thương, đề nghị người gửi xóa bản nháp và dừng phát tán; nếu đã lan rộng, nhờ người lớn hỗ trợ."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T1",
+          "T2"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T4"
+        ],
+        [
+          "T5"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T1",
+          "T3"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T1",
+          "T4"
+        ],
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T1",
+          "T5"
+        ],
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T3",
+          "T4"
+        ],
+        [
+          "T3",
+          "T5"
+        ],
+        [
+          "T4",
+          "T5"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 6,
+      "title": "EM ĐÃ ĐĂNG LẠI – NHƯNG ẢNH ĐÃ BỊ SAO CHÉP",
+      "subtitle": "Nhận trách nhiệm, dừng lan truyền và khắc phục hậu quả",
+      "story": "CÂU CHUYỆN\nTrong lúc đùa vui, em đăng lại ảnh chế làm một bạn cùng lớp buồn. Sau đó em xóa bài, nhưng một số bạn đã chụp màn hình và đăng lại ở nhóm khác. Người bị ảnh hưởng không muốn nói chuyện với em. Em muốn xin lỗi nhưng sợ bị các bạn trách.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Xin lỗi chân thành, nhận trách nhiệm, không biện minh và không yêu cầu bạn phải tha thứ hoặc trả lời ngay."
+        },
+        {
+          "id": "T2",
+          "text": "Dừng mọi bình luận, lượt chia sẻ và hành động khiến ảnh chế tiếp tục lan truyền."
+        },
+        {
+          "id": "T3",
+          "text": "Gỡ bài hoặc bản sao do mình đăng; đề nghị người nhận dừng chia sẻ và xóa nội dung nếu có thể."
+        },
+        {
+          "id": "T4",
+          "text": "Trao đổi với giáo viên hoặc người lớn có trách nhiệm để cùng xử lý các bản sao đã lan sang nhóm khác."
+        },
+        {
+          "id": "T5",
+          "text": "Sau khi đã có cách khắc phục, tôn trọng mong muốn của người bị ảnh hưởng, không nhắc lại câu chuyện để đùa cợt và không tái diễn."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T4"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "T5"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T3",
+          "T4"
+        ],
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T3",
+          "T1"
+        ],
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T3",
+          "T5"
+        ],
+        [
+          "T4",
+          "T1"
+        ],
+        [
+          "T4",
+          "T5"
+        ],
+        [
+          "T1",
+          "T5"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 7,
+      "title": "HÌNH ẢNH GIẢ – TỔN THƯƠNG THẬT",
+      "subtitle": "Ảnh hoặc video giả tạo bằng AI, quyền riêng tư và hỗ trợ người bị ảnh hưởng",
+      "story": "CÂU CHUYỆN\nMột hình ảnh của bạn cùng lớp bị chỉnh sửa bằng công nghệ AI thành nội dung giả gây chế giễu. Hình ảnh bắt đầu xuất hiện trong nhiều nhóm chat. Có người nói đó là ảnh thật, người khác yêu cầu em gửi lại để “kiểm tra”. Bạn trong ảnh đang rất lo lắng và sợ bị mọi người nhìn khác đi.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Báo cho cha mẹ, thầy cô hoặc người lớn đáng tin cậy để bảo vệ bạn và phối hợp xử lý việc phát tán."
+        },
+        {
+          "id": "T2",
+          "text": "Không tải xuống, yêu cầu người khác gửi, chuyển tiếp hoặc đăng lại hình ảnh; không chia sẻ chỉ để “kiểm tra thật hay giả”."
+        },
+        {
+          "id": "T3",
+          "text": "Cùng người lớn ghi nhận tài khoản, đường dẫn, nơi đăng và thời điểm; không lưu hoặc phát tán thêm hình ảnh gây tổn thương."
+        },
+        {
+          "id": "T4",
+          "text": "Báo cáo nội dung hoặc tài khoản trên nền tảng và đề nghị xử lý, gỡ bỏ nội dung giả gây hại."
+        },
+        {
+          "id": "T5",
+          "text": "Lắng nghe, động viên bạn; không đổ lỗi, không hỏi dồn hoặc yêu cầu bạn xem lại hình ảnh để chứng minh sự việc."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T4"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T5",
+          "T1"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T5",
+          "T3"
+        ],
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T5",
+          "T4"
+        ],
+        [
+          "T1",
+          "T3"
+        ],
+        [
+          "T1",
+          "T4"
+        ],
+        [
+          "T3",
+          "T4"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 8,
+      "title": "BẠN NHỜ GIỮ BÍ MẬT – NHƯNG BẠN ĐANG BỊ ĐE DỌA",
+      "subtitle": "Lắng nghe, không hứa giữ bí mật tuyệt đối và kết nối trợ giúp",
+      "story": "CÂU CHUYỆN\nMột người bạn nói rằng có tài khoản liên tục nhắn tin đe dọa và yêu cầu bạn gửi thêm ảnh. Bạn ấy rất sợ, chỉ kể với em và nói: “Cậu hứa đừng kể với ai nhé, nếu người khác biết tớ sẽ xấu hổ”. Em muốn giữ lời hứa nhưng cũng lo bạn không an toàn.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Lắng nghe bình tĩnh, cảm ơn bạn đã tin tưởng; không chất vấn, trách móc hoặc hỏi vì sao bạn lại tin người đó."
+        },
+        {
+          "id": "T2",
+          "text": "Giải thích nhẹ nhàng rằng em không thể hứa giữ kín nếu bạn đang không an toàn; mục đích là tìm người giúp, không phải làm bạn xấu hổ."
+        },
+        {
+          "id": "T3",
+          "text": "Đề nghị cùng bạn chọn một người lớn đáng tin cậy và đi cùng bạn để chia sẻ sự việc."
+        },
+        {
+          "id": "T4",
+          "text": "Nếu bạn chưa thể tự kể, cùng người lớn chia sẻ đúng thông tin cần thiết để bảo vệ bạn; không kể trong nhóm chat hoặc với người không liên quan."
+        },
+        {
+          "id": "T5",
+          "text": "Nếu chưa tìm được người hỗ trợ phù hợp hoặc cần tư vấn bảo vệ trẻ em, nhờ người lớn kết nối Tổng đài 111."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T1"
+        ],
+        [
+          "T2"
+        ],
+        [
+          "T3",
+          "T4"
+        ],
+        [
+          "T5"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T1",
+          "T2"
+        ],
+        [
+          "T1",
+          "T3"
+        ],
+        [
+          "T1",
+          "T4"
+        ],
+        [
+          "T1",
+          "T5"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T3",
+          "T5"
+        ],
+        [
+          "T4",
+          "T5"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 9,
+      "title": "NGƯỜI ĐẦU TIÊN CHƯA LẮNG NGHE",
+      "subtitle": "Kiên trì tìm người hỗ trợ và trình bày điều cần giúp đỡ",
+      "story": "CÂU CHUYỆN\nEm đã kể với một người lớn rằng mình bị làm phiền trên mạng, nhưng người đó nói: “Chắc chỉ là trò đùa, đừng nghĩ nhiều”. Sự việc vẫn tiếp diễn; em nhận được tin nhắn mới và sợ ngày mai đến trường. Em bắt đầu nghĩ rằng nói ra cũng không ích gì.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Chọn một người lớn khác mà em tin tưởng, chẳng hạn cha mẹ, giáo viên chủ nhiệm, người thân hoặc người chăm sóc."
+        },
+        {
+          "id": "T2",
+          "text": "Không tự trách mình và không từ bỏ việc tìm trợ giúp chỉ vì người đầu tiên chưa hiểu hoặc chưa lắng nghe."
+        },
+        {
+          "id": "T3",
+          "text": "Bắt đầu bằng câu ngắn, rõ: “Có một chuyện trên mạng đang làm em thấy không an toàn và vẫn tiếp diễn”."
+        },
+        {
+          "id": "T4",
+          "text": "Nói những điều cần thiết: chuyện gì đang xảy ra, có tiếp tục không, em đang lo điều gì và em cần người lớn giúp việc gì."
+        },
+        {
+          "id": "T5",
+          "text": "Nếu vẫn chưa được hỗ trợ hoặc cần tư vấn bảo vệ trẻ em, đề nghị người lớn cùng liên hệ Tổng đài 111."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T2",
+          "T1"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T4"
+        ],
+        [
+          "T5"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T1",
+          "T3"
+        ],
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T1",
+          "T4"
+        ],
+        [
+          "T2",
+          "T5"
+        ],
+        [
+          "T1",
+          "T5"
+        ],
+        [
+          "T3",
+          "T4"
+        ],
+        [
+          "T3",
+          "T5"
+        ],
+        [
+          "T4",
+          "T5"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    },
+    {
+      "id": 10,
+      "title": "TÀI KHOẢN GIẢ MẠO – CẢ LỚP ĐANG ĐOÁN AI ĐỨNG SAU",
+      "subtitle": "Danh tính giả, không suy đoán, ghi nhận thông tin và báo cáo",
+      "story": "CÂU CHUYỆN\nMột tài khoản mới dùng tên và ảnh đại diện của bạn cùng lớp để đăng lời chế giễu, khiến nhiều người hiểu lầm rằng chính bạn ấy viết. Một số học sinh rủ nhau tìm người đứng sau tài khoản, đăng ảnh chụp màn hình và nhắn tin chất vấn những người bị nghi ngờ. Bạn bị giả mạo đang lo sợ bị cả lớp xa lánh.",
+      "cards": [
+        {
+          "id": "T1",
+          "text": "Không đoán danh tính, đe dọa, chất vấn hoặc công khai tên người bị nghi ngờ khi chưa có căn cứ."
+        },
+        {
+          "id": "T2",
+          "text": "Báo cho bạn bị giả mạo và người lớn đáng tin cậy; tập trung bảo vệ bạn, không đổ lỗi cho bạn."
+        },
+        {
+          "id": "T3",
+          "text": "Cùng người lớn ghi lại tên tài khoản, đường dẫn, thời điểm và bài đăng liên quan; không phát tán ảnh chụp màn hình."
+        },
+        {
+          "id": "T4",
+          "text": "Báo cáo tài khoản giả mạo và nội dung gây hại trên nền tảng; phối hợp với nhà trường/người có trách nhiệm khi cần."
+        },
+        {
+          "id": "T5",
+          "text": "Không chia sẻ ảnh chụp màn hình, không bình luận suy đoán và không kéo thêm người vào cuộc tìm kiếm danh tính."
+        }
+      ],
+      "priorityGroups": [
+        [
+          "T1",
+          "T5"
+        ],
+        [
+          "T2"
+        ],
+        [
+          "T3"
+        ],
+        [
+          "T4"
+        ]
+      ],
+      "scoringPairs": [
+        [
+          "T1",
+          "T2"
+        ],
+        [
+          "T5",
+          "T2"
+        ],
+        [
+          "T1",
+          "T3"
+        ],
+        [
+          "T5",
+          "T3"
+        ],
+        [
+          "T1",
+          "T4"
+        ],
+        [
+          "T5",
+          "T4"
+        ],
+        [
+          "T2",
+          "T3"
+        ],
+        [
+          "T2",
+          "T4"
+        ],
+        [
+          "T3",
+          "T4"
+        ]
+      ],
+      "answerExplanation": "",
+      "maxScore": 100
+    }
+  ]
+}

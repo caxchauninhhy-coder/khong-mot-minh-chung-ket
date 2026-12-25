@@ -1,0 +1,11 @@
+HUONG DAN CAP NHAT GITHUB PAGES – VONG CHUNG KET 1.0.1
+
+1. Giai nen goi ZIP.
+2. Mo repository khong-mot-minh-chung-ket.
+3. Chon Add file → Upload files.
+4. Chon toan bo file va thu muc ben trong goi da giai nen (khong tai ZIP len).
+5. Commit changes vao nhanh main.
+6. GitHub Pages cau hinh Deploy from a branch / main / root se tu trien khai.
+7. Mo trang game va nhan Ctrl+F5 neu con cache cu.
+
+Luu y: day la frontend release; backend Cloudflare Worker va Google Apps Script chua ket noi. Khong su dung de to chuc thi chinh thuc/trao giai truoc khi hoan tat backend va kiem thu.
